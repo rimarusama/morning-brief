@@ -1,6 +1,6 @@
 # Morning Brief
 
-**The day's news in five minutes — India, world, markets and deals.**
+**Today's news in short: India, world, markets and deals.**
 
 Live site: https://rimarusama.github.io/morning-brief/
 
@@ -8,15 +8,15 @@ A new edition goes up every morning by about 6:15 AM IST. Each edition has:
 
 | Part | What it is |
 | --- | --- |
-| Markets strip | Sensex, Nifty, rupee, crude and more at the last Indian close |
-| 60-second brief | The five stories to know, one line each — tap to jump to the full story |
-| What to watch | Events coming up today and this week, in IST |
-| Stories | 12–20 stories in India, World, Markets, Business & Deals, Economy, Tech, Science and Sports. Each has a short summary, *why it matters*, an *exam fact* where useful, and source links |
-| Exam picks | Stories with a fact worth remembering for SSC, Banking, RRB and MBA exams (practise them on the [GK Practice Sheet](https://rimarusama.github.io/gk-practice-sheet/)) |
+| Market ticker | Sensex, Nifty, rupee, crude and more at the last Indian close |
+| Top 5 | The five stories to know, one line each; tap to jump to the full story |
+| Stories | 12–16 stories of under 60 words each in India, World, Markets, Business, Economy, Tech, Science and Sports, each with its key number, *why it matters* and a link to the original report |
+| Coming up | Events today and this week, in IST |
+| Exam | Stories with a fact worth remembering for SSC, Banking, RRB and MBA exams (practise them on the [GK Practice Sheet](https://rimarusama.github.io/gk-practice-sheet/)) |
 | Saved | Stories you bookmarked, kept on your device |
 | Past editions + search | Every earlier edition, and search across all of them |
 
-It works well on a phone: add it to your home screen from the browser menu and it opens like an app, including the last edition you loaded when you're offline. The **Aa** button makes the text bigger.
+Add it to your home screen from the browser menu and it opens like an app, including the last edition you loaded when you're offline. The **Aa** button makes the text bigger.
 
 ## How the daily update works
 

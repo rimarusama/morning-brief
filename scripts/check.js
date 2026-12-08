@@ -51,7 +51,7 @@ files.forEach((f) => {
   if (isNaN(new Date(ed.updated))) bad(where, '"updated" must be an ISO time like 2026-12-09T06:05:00+05:30');
   const stories = Array.isArray(ed.stories) ? ed.stories : [];
   if (stories.length < 8) bad(where, 'needs at least 8 stories (has ' + stories.length + ')');
-  if (stories.length > 30) bad(where, 'more than 30 stories — keep it a brief');
+  if (stories.length > 20) bad(where, 'more than 20 stories: keep it brief');
   const ids = new Set();
   const titles = new Set();
   stories.forEach((s, i) => {
@@ -61,12 +61,20 @@ files.forEach((f) => {
     ids.add(s.id);
     if (!CATS.includes(s.cat)) bad(w, 'cat must be one of ' + CATS.join(', '));
     if (!isStr(s.title, 15)) bad(w, 'title is missing or too short');
-    else if (s.title.length > 130) bad(w, 'title is longer than 130 characters');
+    else if (s.title.length > 90) bad(w, 'title is longer than 90 characters');
     if (titles.has((s.title || '').toLowerCase())) bad(w, 'duplicate title');
     titles.add((s.title || '').toLowerCase());
-    if (words(s.summary) < 20) bad(w, 'summary is under 20 words');
-    if (words(s.summary) > 110) bad(w, 'summary is over 110 words — tighten it');
+    if (words(s.summary) < 25) bad(w, 'summary is under 25 words');
+    if (words(s.summary) > 60) bad(w, 'summary is ' + words(s.summary) + ' words; the limit is 60');
     if (s.why !== undefined && !isStr(s.why, 10)) bad(w, '"why" is empty');
+    if (words(s.why) > 22) bad(w, '"why" is over 22 words');
+    if (words(s.exam) > 25) bad(w, '"exam" is over 25 words');
+    if (!s.stat || !isStr(s.stat.n) || !isStr(s.stat.l)) bad(w, 'needs "stat": {"n": key number, "l": short label}');
+    else {
+      if (s.stat.n.length > 10) bad(w, 'stat.n is over 10 characters');
+      if (s.stat.l.length > 36) bad(w, 'stat.l is over 36 characters');
+    }
+    [s.title, s.summary, s.why, s.exam].forEach((t) => { if (typeof t === 'string' && t.includes('\u2014')) bad(w, 'uses an em dash (\u2014); use a comma, colon or full stop'); });
     if (s.exam !== undefined && !isStr(s.exam, 10)) bad(w, '"exam" is empty — remove the field instead');
     const src = Array.isArray(s.sources) ? s.sources : [];
     if (!src.length) bad(w, 'needs at least one source');
@@ -76,9 +84,10 @@ files.forEach((f) => {
     });
   });
   const brief = Array.isArray(ed.brief) ? ed.brief : [];
-  if (brief.length < 3 || brief.length > 7) bad(where, 'brief should have 3–7 lines (has ' + brief.length + ')');
+  if (brief.length !== 5) bad(where, 'brief (Top 5) needs exactly 5 lines (has ' + brief.length + ')');
   brief.forEach((b, i) => {
     if (!isStr(b.text, 20)) bad(where + ' brief ' + (i + 1), 'text is missing or too short');
+    else if (words(b.text) > 22) bad(where + ' brief ' + (i + 1), 'over 22 words');
     if (!ids.has(b.story)) bad(where + ' brief ' + (i + 1), 'points to story "' + b.story + '", which does not exist');
   });
   if (ed.markets) {

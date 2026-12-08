@@ -1,6 +1,6 @@
 // Morning Brief service worker: network first, so each morning's edition shows up straight away;
 // falls back to the last copy when offline.
-const CACHE = 'mb-v1';
+const CACHE = 'mb-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './data/editions.json'];
 
 self.addEventListener('install', (e) => {
