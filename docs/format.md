@@ -1,0 +1,63 @@
+# Edition format
+
+Each edition is one JSON file, `data/YYYY-MM-DD.json`, named after the morning it is published (IST). `data/editions.json` lists every edition, newest first.
+
+## data/editions.json
+
+```json
+{
+  "editions": [
+    {"date": "2026-12-09", "covers": "7–8 Dec 2026", "count": 19, "lead": "Headline of the first story"}
+  ]
+}
+```
+
+`count` must equal the number of stories in that edition's file; `lead` is the first story's title.
+
+## data/YYYY-MM-DD.json
+
+```json
+{
+  "date": "2026-12-09",
+  "covers": "8 Dec 2026",
+  "updated": "2026-12-09T06:05:00+05:30",
+  "brief": [
+    {"text": "One sentence, under 30 words.", "story": "story-id"}
+  ],
+  "markets": {
+    "asof": "Indian close, Tue 8 Dec",
+    "items": [
+      {"k": "Sensex", "v": "84,406.94", "c": "−0.08%", "dir": "down"}
+    ]
+  },
+  "stories": [
+    {
+      "id": "short-id",
+      "cat": "india",
+      "title": "Headline, under 110 characters",
+      "summary": "2–4 sentences, 40–90 words, in our own words.",
+      "why": "One sentence on why it matters.",
+      "exam": "Optional: one exam-worthy fact linked to the story.",
+      "sources": [{"name": "Publication", "url": "https://..."}]
+    }
+  ],
+  "watch": [
+    {"when": "Thu, 12:30 AM IST", "text": "What is happening."}
+  ]
+}
+```
+
+| Field | Rules |
+| --- | --- |
+| `date` | Same as the file name. |
+| `covers` | The news period, e.g. `8 Dec 2026` or `6–8 Dec 2026`. |
+| `updated` | When the edition was written, with the `+05:30` offset. |
+| `brief` | 3–7 lines (normally 5). Each `story` must be an `id` in `stories`. |
+| `markets` | Optional. `dir` is `up`, `down` or `flat` (colour and arrow). `v` may be empty if only a change is known. |
+| `stories` | 8–30 stories, most important first for an Indian reader. `id`: lowercase letters, digits, hyphens; unique in the file. |
+| `cat` | One of `india`, `world`, `markets`, `business`, `economy`, `tech`, `science`, `sports`. |
+| `exam` | Only stable, checkable facts (capitals, organisations and their HQs, exercise names, records). Leave the field out when there is nothing useful. |
+| `sources` | At least one, normally two or three; `https://` links to the actual articles or official pages. |
+| `watch` | Optional upcoming events, times in IST. |
+
+Run `node scripts/check.js` after any edit; it must print `All checks passed.`

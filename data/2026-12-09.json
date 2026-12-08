@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-09",
+  "covers": "7–8 Dec 2026",
+  "updated": "2026-12-09T02:35:00+05:30",
+  "brief": [
+    {"text": "Germany's far-right AfD will lead a state government for the first time since WWII after Ulrich Siegmund was elected premier of Saxony-Anhalt.", "story": "afd"},
+    {"text": "Tesla and SpaceX dropped their merger talks after failing to agree on valuation; Tesla stock fell about 8%.", "story": "tesla"},
+    {"text": "Sensex and Nifty ended almost flat as investors waited for the US Fed, which is expected to raise rates early Thursday (IST).", "story": "mkt"},
+    {"text": "Sindarov beat Gukesh in Game 12 and now needs only a draw from the last two games to win the world chess title.", "story": "chess"},
+    {"text": "PM Modi starts a four-nation tour on Thursday; the India–EU trade deal is expected to be signed in Brussels on 16 Dec.", "story": "modi"}
+  ],
+  "markets": {
+    "asof": "Indian close, Tue 8 Dec",
+    "items": [
+      {"k": "Sensex", "v": "84,406.94", "c": "−0.08%", "dir": "down"},
+      {"k": "Nifty 50", "v": "25,935.35", "c": "+0.05%", "dir": "up"},
+      {"k": "Nifty Midcap 100", "v": "", "c": "+0.82%", "dir": "up"},
+      {"k": "₹ per $", "v": "92.54", "c": "rupee +0.2%", "dir": "up"},
+      {"k": "Brent crude", "v": "~$90", "c": "near 2-week low", "dir": "flat"}
+    ]
+  },
+  "stories": [
+    {
+      "id": "afd",
+      "cat": "world",
+      "title": "Far-right AfD wins a German state government for the first time since WWII",
+      "summary": "Saxony-Anhalt's state parliament elected the AfD's Ulrich Siegmund as premier with 44 votes in a second-round secret ballot, after he fell one vote short in the first round. The count suggests a handful of lawmakers from other parties backed him. Protesters clashed with police in Magdeburg after the vote.",
+      "why": "It breaks the 'firewall' that mainstream German parties have kept against the AfD, and is a blow to Chancellor Friedrich Merz's CDU.",
+      "exam": "Saxony-Anhalt's capital is Magdeburg. The head of a German state government is called the Minister-President.",
+      "sources": [
+        {"name": "Euronews", "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"},
+        {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"},
+        {"name": "Israel Hayom", "url": "https://www.israelhayom.com/2026/12/08/afd-ulrich-siegmund-saxony-anhalt-premier/"}
+      ]
+    },
+    {
+      "id": "tesla",
+      "cat": "business",
+      "title": "Tesla and SpaceX call off their merger over valuation",
+      "summary": "Special committees set up by Elon Musk's two companies could not agree on terms, including how much each was worth, so the talks have ended, Tesla said in a filing on Monday. The plan — with SpaceX expected to absorb Tesla — would have been the largest corporate merger on record. Tesla shares fell about 8–9% on the news while SpaceX rose about 4%.",
+      "why": "The collapse ends a deal that would have tightened Musk's control over both firms. They still jointly build Terafab, a chip plant in Texas.",
+      "sources": [
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/business/tesla-spacex-merger-talks-fail-9.7451043"},
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"},
+        {"name": "Reuters via Investing.com", "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-suddenly-end-megamerger-talks-over-valuation-deadlock-5073403"}
+      ]
+    },
+    {
+      "id": "mkt",
+      "cat": "markets",
+      "title": "Sensex, Nifty end flat before the Fed; midcaps outperform",
+      "summary": "The Sensex slipped 71 points (0.08%) to 84,406.94 while the Nifty edged up 14 points (0.05%) to 25,935.35, as early gains faded on profit-taking. Realty, consumer durables and chemical stocks rose; bank stocks weighed. The Nifty Midcap 100 gained 0.82%. The rupee closed near 92.54 per dollar, its strongest in a week, helped by lower oil prices.",
+      "why": "Markets are in wait-and-watch mode before the US rate decision early Thursday (IST).",
+      "sources": [
+        {"name": "The Hawk (IANS)", "url": "https://www.thehawk.in/share-market-today/2026-12-08"},
+        {"name": "Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/"},
+        {"name": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40452621/indian-rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging"}
+      ]
+    },
+    {
+      "id": "chess",
+      "cat": "sports",
+      "title": "Sindarov beats Gukesh in Game 12, needs a draw to become world chess champion",
+      "summary": "Uzbek challenger Javokhir Sindarov won with the black pieces on his 21st birthday, ending the game with a queen sacrifice on move 33 — a day after Gukesh had pulled a game back. He now leads 7–5 in Geneva and needs just half a point from the last two games to take the title.",
+      "why": "Gukesh must win both remaining games to force a tiebreak and keep his crown.",
+      "exam": "The first player to 7½ points wins the 14-game match. Gukesh became the youngest undisputed world champion in 2024, aged 18.",
+      "sources": [
+        {"name": "Chess.com", "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12"},
+        {"name": "ChessBase India", "url": "https://chessbase.in/news/world-championship-2026-game-12-report"},
+        {"name": "The Tribune (ANI)", "url": "https://www.tribuneindia.com/news/sports/world-chess-championship-sindarov-wins-game-12-in-style-with-queen-sacrifice-gukesh-in-must-win-situation-for-remaining-two-games"}
+      ]
+    },
+    {
+      "id": "modi",
+      "cat": "india",
+      "title": "PM Modi's four-nation tour starts Thursday; India–EU trade deal due on 16 Dec",
+      "summary": "Modi will visit the Czech Republic, Canada, the US and Belgium from 10 to 17 December. The Prague stop (10–11 Dec) is the first visit by an Indian prime minister to the Czech Republic, and the Canada leg (11–12 Dec) is his first bilateral visit there since 2015. He attends the G20 summit in Miami on 14–15 Dec and ends in Brussels, where the India–EU free trade agreement is expected to be signed.",
+      "why": "The EU pact would open one of India's largest export markets; defence, energy and critical minerals are also on the agenda.",
+      "exam": "21st G20 Leaders' Summit: Miami, USA. Czech PM: Andrej Babiš. Canada PM: Mark Carney.",
+      "sources": [
+        {"name": "DeshGujarat (MEA)", "url": "https://deshgujarat.com/2026/12/07/pm-modi-to-embark-on-four-nation-visit-from-dec-10/"},
+        {"name": "ETV Bharat", "url": "https://www.etvbharat.com/en/bharat/trade-and-investment-theme-for-pm-modis-four-nation-visit-foreign-secretaery-vikram-misri-enn26120806932"},
+        {"name": "Global Governance News", "url": "https://globalgovernancenews.com/modi-four-nation-visit-december-2026-g20-summit/"}
+      ]
+    },
+    {
+      "id": "fed",
+      "cat": "economy",
+      "title": "US Fed expected to raise rates early Thursday (IST)",
+      "summary": "The Federal Reserve ends its two-day meeting on 9 December and is widely expected to lift its benchmark rate by a quarter point to 4.00–4.25%. The decision is due at 2 pm US Eastern time — 12:30 am IST on Thursday — followed by Chair Kevin Warsh's press conference. Some officials have argued for a bigger half-point move, even though US employers shed 6,000 jobs in November.",
+      "why": "Higher US rates tend to pull foreign money out of emerging markets like India and put pressure on the rupee.",
+      "exam": "The Fed's rate-setting body is the Federal Open Market Committee (FOMC).",
+      "sources": [
+        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"},
+        {"name": "We Are Savers", "url": "https://wearesavers.com/world/us/2026/12/08/fed-rate-decision-dec-9-2026"},
+        {"name": "J.P. Morgan (Chase)", "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"}
+      ]
+    },
+    {
+      "id": "amca",
+      "cat": "business",
+      "title": "Bharat Forge-led group reported lowest bidder for ₹15,000-crore AMCA prototypes",
+      "summary": "Reports said a consortium of Bharat Forge (50%), BEML (30%) and Data Patterns (20%) submitted the lowest bid to build prototypes of the Advanced Medium Combat Aircraft, India's fifth-generation stealth fighter. Data Patterns jumped about 13% intraday and Bharat Forge about 8%. The companies said they have had no official word on the result; commercial bids were opened on 7 December.",
+      "why": "A win would be a multi-year order for all three, but nothing is final until contract talks conclude.",
+      "exam": "The AMCA is designed by the Aeronautical Development Agency (ADA), Bengaluru.",
+      "sources": [
+        {"name": "Outlook Money", "url": "https://www.outlookmoney.com/invest/defense-sector-surges-bharat-forge-led-consortium-emerged-lowest-bidder-for-15000-crore-amca-prototype-programme"},
+        {"name": "The Statesman (IANS)", "url": "https://www.thestatesman.com/business/amca-fighter-jet-deal-bharat-forge-data-patterns-clarify-bid-status-1503672033.html"},
+        {"name": "DSIJ", "url": "https://insights.dsij.in/dsijarticledetail/bharat-forge-vs-beml-vs-data-patterns-comparison-60862"}
+      ]
+    },
+    {
+      "id": "fortis",
+      "cat": "business",
+      "title": "Fortis to buy Gleneagles India from its own promoter in a ₹2,182-crore share swap",
+      "summary": "Fortis Healthcare will acquire about 99.2% of Gleneagles Healthcare India from Northern TK Venture, a unit of its promoter IHH Healthcare, paying with new Fortis shares instead of cash. The deal values Gleneagles India at an enterprise value of about ₹2,333 crore and adds six hospitals. Separately, IHH will put ₹2,000 crore into Fortis through a preferential share issue.",
+      "why": "A related-party deal: minority shareholders will look closely at the ₹850 share price used for the swap. It brings IHH's Indian hospitals under one listed company.",
+      "sources": [
+        {"name": "Entrepreneur India", "url": "https://india.entrepreneur.com/business-news/fortis-healthcare-to-acquire-99-2-of-gleneagles-healthcare-india"},
+        {"name": "CNBC-TV18 via TradingView", "url": "https://www.tradingview.com/news/cnbctv:ec2adb9c0094b:0/"},
+        {"name": "Kotak Neo", "url": "https://www.kotakneo.com/news/stocks/fortis-healthcare-announces-rs-2182-crore-gleneagles-india-acquisition-and-rs-2000-crore-fundraising/"}
+      ]
+    },
+    {
+      "id": "deals",
+      "cat": "business",
+      "title": "India's deal value jumps 38% to $16.5 billion in November",
+      "summary": "Grant Thornton Bharat counted 193 transactions worth $16.5 billion across M&A, private equity and public markets in November. Deal numbers fell 15%, but a few big tickets lifted value — two transactions made up 84% of M&A value. IPOs raised $4.6 billion, the highest monthly total of 2026, and outbound acquisitions rose to $3.4 billion from $398 million in October.",
+      "why": "Fewer but larger deals, and a strong IPO pipeline, point to a busy year-end for bankers.",
+      "sources": [
+        {"name": "Business Standard", "url": "https://www.business-standard.com/amp/industry/news/india-s-dealmaking-sees-193-transactions-worth-16-5-bn-in-november-126120800820_1.html"},
+        {"name": "NationPress", "url": "https://www.nationpress.com/business/deal-value-jumps-38percent-to-dollar165-bn-in-november"},
+        {"name": "The Hawk", "url": "https://www.thehawk.in/news/economy-and-business/business/indias-deal-activity-touches-165-bn-in-nov-driven-by-large-ticket-transactions"}
+      ]
+    },
+    {
+      "id": "china",
+      "cat": "economy",
+      "title": "China's trade surplus hits a record $1.16 trillion for January–November",
+      "summary": "China's November exports grew 30.2% from a year earlier and imports surged 41.8%, leaving a monthly surplus of $117.5 billion. That takes the 11-month surplus to about $1.16 trillion, putting 2026 on course to beat last year's full-year record of nearly $1.19 trillion. Exports to the US jumped 40.2%, helped by AI-related demand.",
+      "why": "A surplus this large raises the risk of fresh trade friction with China's major partners.",
+      "exam": "China's trade data are released by its General Administration of Customs.",
+      "sources": [
+        {"name": "Reuters via Investing.com", "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368"},
+        {"name": "AP via US News", "url": "https://www.usnews.com/news/business/articles/2026-12-07/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar"},
+        {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge"}
+      ]
+    },
+    {
+      "id": "pak",
+      "cat": "world",
+      "title": "Pakistan strikes Afghan border province after the Reko Diq mine attack",
+      "summary": "Pakistan said an overnight airstrike in Afghanistan's Nimroz province killed more than three dozen militants it linked to last week's attack on the Reko Diq copper and gold project in Balochistan. Afghan authorities gave a very different account: three of their security personnel killed and four wounded at a security post.",
+      "why": "It raises the risk of another round of Pakistan–Afghanistan border clashes.",
+      "exam": "Nimroz province borders both Iran and Pakistan; Reko Diq is in Pakistan's Balochistan.",
+      "sources": [
+        {"name": "ABC News (AP)", "url": "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405"},
+        {"name": "The Defense Post", "url": "https://thedefensepost.com/2026/12/08/afghanistan-pakistani-airstrike/"},
+        {"name": "IOL (AFP)", "url": "https://iol.co.za/mercury/news/2026-12-08-pakistan-strikes-afghan-site-after-deadly-reko-diq-mine-attack/"}
+      ]
+    },
+    {
+      "id": "france",
+      "cat": "world",
+      "title": "Macron orders eight more nuclear reactors for France",
+      "summary": "France will build eight new EPR2 reactors — two each at Chinon, Nogent-sur-Seine, Le Blayais and Creys-Mépieu — on top of six already approved, with the wider programme possibly reaching 20. The new units are due to start operating from 2050. Macron said the EU has cleared French state aid for them.",
+      "why": "It commits France to decades of costly building to cut its dependence on imported oil and gas.",
+      "exam": "EPR stands for European Pressurised Reactor; EPR2 is its simplified next version.",
+      "sources": [
+        {"name": "Reuters via The Star", "url": "https://www.thestar.com.my/news/world/2026/12/08/macron-announces-eight-more-french-nuclear-reactors-despite-cost-climate-concerns"},
+        {"name": "Connexion France", "url": "https://www.connexionfrance.com/news/france-announces-sites-for-eight-more-nuclear-reactors/834155"},
+        {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion"}
+      ]
+    },
+    {
+      "id": "odisha",
+      "cat": "india",
+      "title": "Odisha hooch tragedy: police count of deaths rises to 41",
+      "summary": "Spurious liquor sold in Simulia in Balasore district has killed 41 people by the police count as of Sunday — 36 in Balasore and five in neighbouring Bhadrak. The state's official tally, recorded after post-mortems, stood at 35. The Crime Branch has taken over the probe, at least 10 people have been arrested, and the state has ordered raids and border checks.",
+      "why": "Doctors suspect methanol poisoning; nearly 100 people were in hospital at the peak.",
+      "sources": [
+        {"name": "News Today", "url": "https://newstodaynet.com/2026/12/07/odisha-liquor-deaths-rise-to-41-hundreds-hospitalised/"},
+        {"name": "Industry Odisha", "url": "https://www.industryodisha.com/odisha-1/odisha-hooch-tragedy-balasore-toll-hits-37-as-state-orders-illicit-liquor-crackdown"},
+        {"name": "The Pioneer", "url": "https://dailypioneer.com/india/odisha-spurious-liquor-death-toll-rises-37-balasore"}
+      ]
+    },
+    {
+      "id": "nvidia",
+      "cat": "tech",
+      "title": "US charges executive over routing Nvidia AI chips to China for Megaspeed",
+      "summary": "A superseding indictment unsealed in Manhattan accuses Chinese executive Shuwei 'Sam' Shao of working with two former Super Micro figures to buy servers packed with Nvidia AI chips and divert them to China on behalf of Megaspeed, a Singapore cloud company. It is the first chip-smuggling prosecution tied to Nvidia. Nvidia CEO Jensen Huang told US lawmakers last week the company had found no evidence that Megaspeed diverted its chips.",
+      "why": "It raises pressure on US chipmakers to show their export controls actually work.",
+      "sources": [
+        {"name": "NBC News", "url": "https://www.nbcnews.com/tech/tech-news/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-rcna613516"},
+        {"name": "Forbes", "url": "https://www.forbes.com/sites/saradorn/2026/12/08/executive-working-on-behalf-of-megaspeed-indicted-for-diverting-nvidia-chips-to-china/"},
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/world/nvidia-ai-chips-megaspeed-china-justice-department-9.7452593"}
+      ]
+    },
+    {
+      "id": "ukai",
+      "cat": "tech",
+      "title": "UK moves to bring standalone AI chatbots under its online safety law",
+      "summary": "Britain opened a seven-week consultation on extending the Online Safety Act to AI chatbots that generate content straight from a model; these currently escape the rules unless they include search or user-to-user features. Regulator Ofcom would get powers to investigate and act against services that fail to protect people from illegal content.",
+      "why": "It is one of the first moves by a major country to regulate one-to-one AI chat the way it regulates social media.",
+      "sources": [
+        {"name": "GOV.UK", "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content"},
+        {"name": "Reuters via KELO", "url": "https://kelo.com/2026/12/08/uk-plans-to-extend-online-safety-law-to-standalone-ai-chatbots/"},
+        {"name": "The News", "url": "https://www.thenews.com.pk/latest/1426882-uk-moves-to-bring-standalone-ai-chatbots-under-online-safety-act"}
+      ]
+    },
+    {
+      "id": "roman",
+      "cat": "science",
+      "title": "NASA releases the first images from the Roman Space Telescope",
+      "summary": "NASA unveiled seven images from the Nancy Grace Roman Space Telescope, launched in August, at the American Geophysical Union meeting in San Francisco. They include the crowded centre of the Milky Way, the Carina and Orion nebulae and the Large Magellanic Cloud; the largest panorama has more than 10 billion pixels.",
+      "why": "Roman is built for fast, wide sky surveys, complementing the deep but narrow views of the Webb telescope.",
+      "exam": "The telescope is named after Nancy Grace Roman, NASA's first Chief of Astronomy.",
+      "sources": [
+        {"name": "UPI", "url": "https://www.upi.com/Top_News/US/2026/12/07/nasa-releases-first-images-from-nancy-grace-roman-telescope/5281796694094"},
+        {"name": "NBC News", "url": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088"},
+        {"name": "Space.com", "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"}
+      ]
+    },
+    {
+      "id": "esha",
+      "cat": "sports",
+      "title": "Esha Singh named ISSF Women's Pistol Shooter of the Year",
+      "summary": "The 21-year-old from Hyderabad, world No. 1 in women's 25m pistol, also won the ISSF People's Choice award, while Shahu Tushar Mane took the men's People's Choice award. Her 2026 season included a world record in the 25m pistol final at the Munich World Cup and back-to-back World Cup golds.",
+      "why": "It is one of the top global honours for an Indian shooter in an Olympic discipline.",
+      "exam": "ISSF is the International Shooting Sport Federation, headquartered in Munich, Germany.",
+      "sources": [
+        {"name": "The Bridge (PTI)", "url": "https://thebridge.in/shooting/esha-singh-issfs-woman-pistol-shooter-of-the-year-58628"},
+        {"name": "ThePrint (PTI)", "url": "https://theprint.in/sport/esha-singh-is-issfs-woman-pistol-shooter-of-the-year/3120743/"},
+        {"name": "Goemkarponn", "url": "https://goemkarponn.com/esha-singh-named-issf-womens-pistol-shooter-of-the-year-after-record-breaking-2026/"}
+      ]
+    },
+    {
+      "id": "surya",
+      "cat": "india",
+      "title": "India–Nepal army exercise Suryakiran ends in Nepal",
+      "summary": "The 20th edition of Suryakiran wrapped up after two weeks of joint training that began on 25 November at the Nepal Army Battle School in Saljhandi, Rupandehi district. The drills covered jungle warfare, disaster management and humanitarian assistance.",
+      "why": "Regular joint training keeps the two armies able to work together, especially in disaster relief.",
+      "exam": "Suryakiran is the India–Nepal joint military exercise; the 2026 edition was its 20th.",
+      "sources": [
+        {"name": "News On AIR", "url": "https://newsonair.gov.in/india-nepal-joint-military-exercise-suryakiran-concludes/"}
+      ]
+    },
+    {
+      "id": "sugar",
+      "cat": "economy",
+      "title": "Sugar mills told to sell their full December quota",
+      "summary": "The Department of Food and Public Distribution has told mills to sell all of their domestic release quota for December, at least 45% of it by 15 December and the rest in the second half of the month.",
+      "why": "Clear deadlines stop mills holding back stock, which helps keep supplies and retail prices steady.",
+      "exam": "Monthly sugar release quotas are set by the Department of Food and Public Distribution.",
+      "sources": [
+        {"name": "News On AIR", "url": "https://newsonair.gov.in/government-directs-sugar-mills-to-sell-entire-allocated-domestic-quota-for-december-2026/"}
+      ]
+    }
+  ],
+  "watch": [
+    {"when": "Thu, 12:30 AM IST", "text": "US Fed rate decision — a quarter-point hike to 4.00–4.25% is expected."},
+    {"when": "Thu, 10 Dec", "text": "US November inflation (CPI) data."},
+    {"when": "Thu, 10 Dec", "text": "PM Modi leaves for Prague, the first stop of his four-nation tour."},
+    {"when": "Next game", "text": "World Chess Championship Game 13 — a draw makes Sindarov champion."},
+    {"when": "14–21 Dec", "text": "UGC-NET exams; admit cards are out on the NTA website."}
+  ]
+}
