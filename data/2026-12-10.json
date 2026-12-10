@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-10",
+  "covers": "9 Dec 2026",
+  "updated": "2026-12-10T05:52:00+05:30",
+  "brief": [
+    {
+      "text": "The US Fed raised rates by a quarter point to 4–4.25% and signalled two more hikes in 2027.",
+      "story": "fed"
+    },
+    {
+      "text": "Sensex rose 0.13% and Nifty 0.11% before the Fed decision, led by IT and PSU bank shares.",
+      "story": "mkt"
+    },
+    {
+      "text": "Meghalaya and Arunachal ratified the women's quota amendment, taking the count to eight of the 14 states needed.",
+      "story": "quota-bill"
+    },
+    {
+      "text": "Tata Steel's ₹16,756-crore open offer for 26% of APL Apollo Tubes will run 15–29 January.",
+      "story": "apl-apollo"
+    },
+    {
+      "text": "The Cabinet cleared Sagarmala 2.0, a ₹8,873-crore, ten-year plan to expand ports and coastal links.",
+      "story": "sagarmala"
+    }
+  ],
+  "markets": {
+    "asof": "Indian close, Wed 9 Dec",
+    "items": [
+      {
+        "k": "Sensex",
+        "v": "84,512.45",
+        "c": "+0.13%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty 50",
+        "v": "25,963.35",
+        "c": "+0.11%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty Midcap 100",
+        "v": "",
+        "c": "−0.13%",
+        "dir": "down"
+      },
+      {
+        "k": "Nifty Smallcap 100",
+        "v": "",
+        "c": "+0.78%",
+        "dir": "up"
+      },
+      {
+        "k": "S&P 500 (US close)",
+        "v": "7,258",
+        "c": "+0.01%",
+        "dir": "flat"
+      },
+      {
+        "k": "Nasdaq (US close)",
+        "v": "24,063",
+        "c": "+0.2%",
+        "dir": "up"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "fed",
+      "cat": "economy",
+      "title": "US Fed raises rates to 4–4.25% and signals two more hikes in 2027",
+      "summary": "The Federal Reserve raised its benchmark rate by a quarter point to 4.00–4.25% on Wednesday, its second increase this year, in a unanimous 12–0 vote. Officials' projections point to two more hikes in 2027. The move came even though US employers shed 6,000 jobs in November.",
+      "why": "Higher US rates can draw foreign money away from Indian markets and weigh on the rupee.",
+      "exam": "Kevin Warsh chairs the US Federal Reserve, whose Federal Open Market Committee (FOMC) sets interest rates.",
+      "stat": {
+        "n": "4–4.25%",
+        "l": "new Fed funds target range"
+      },
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+        }
+      ]
+    },
+    {
+      "id": "mkt",
+      "cat": "markets",
+      "title": "Sensex, Nifty edge higher as IT and PSU bank shares gain before the Fed",
+      "summary": "The Sensex rose 105.51 points, or 0.13%, to 84,512.45 and the Nifty 50 gained 0.11% to 25,963.35 after a choppy session. IT shares rose 1.41% and PSU banks also gained, while realty and FMCG fell. The Nifty Midcap 100 slipped 0.13% and the Smallcap 100 rose 0.78%.",
+      "why": "The Fed's hike came after Indian markets closed, so Thursday's session is the first to react.",
+      "stat": {
+        "n": "84,512",
+        "l": "Sensex close, up 0.13%"
+      },
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-rise-it-psu-bank-stocks-lead-market-gains-572176-2026-12-09"
+        },
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-9-2026-sensex-nifty-end-marginally-higher-ahead-of-fed-rate-decision"
+        }
+      ]
+    },
+    {
+      "id": "quota-bill",
+      "cat": "india",
+      "title": "Eight states have now ratified the women's quota amendment; 14 are needed",
+      "summary": "Meghalaya and Arunachal Pradesh ratified the Constitution (132nd Amendment) Bill by voice vote on Wednesday, a day after Maharashtra, taking the total to eight. At least 14 of the 28 state legislatures must approve it before it goes to the President. Odisha and Gujarat are expected to vote on Thursday.",
+      "why": "It would allow a 50% larger Lok Sabha after delimitation, with one-third of seats reserved for women.",
+      "exam": "Article 368 of the Constitution sets out Parliament's power to amend the Constitution and the procedure for doing so.",
+      "stat": {
+        "n": "8",
+        "l": "states have ratified; 14 needed"
+      },
+      "sources": [
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/news/india/meghalaya-and-arunachal-assemblies-ratify-132nd-constitution-amendment-bill-on-delimitation-women-quota-latest-updates-2026-12-09-1061440"
+        },
+        {
+          "name": "NationPress",
+          "url": "https://www.nationpress.com/national/womens-quota-bill-8-states-in-6-to-go"
+        }
+      ]
+    },
+    {
+      "id": "apl-apollo",
+      "cat": "business",
+      "title": "Tata Steel's ₹16,756-crore open offer for APL Apollo to run 15–29 January",
+      "summary": "Tata Steel will offer ₹2,301.40 a share for up to 26% of APL Apollo Tubes, about 7.28 crore shares, in an open offer that runs from 15 to 29 January 2027. The offer is worth up to ₹16,756 crore. Tata Steel already owns 9.91% of the steel-pipe maker.",
+      "why": "If fully taken up, the offer would lift Tata Steel's stake to about 42.5%.",
+      "exam": "Under SEBI's takeover rules, an acquirer crossing the trigger threshold must make an open offer for at least 26% of shares.",
+      "stat": {
+        "n": "₹16,756 cr",
+        "l": "maximum size of the open offer"
+      },
+      "sources": [
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/stocks/tata-steel-open-offer-to-acquire-26-stake-in-apl-apollo-tubes-to-open-on-jan-15-check-details/article-204663/"
+        },
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"
+        },
+        {
+          "name": "Business Today (1 Dec)",
+          "url": "https://www.businesstoday.in/markets/stocks/story/tata-steel-cuts-proposed-stake-buy-in-apl-apollo-tubes-revises-transaction-structure-570572-2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "sagarmala",
+      "cat": "india",
+      "title": "Cabinet clears ₹8,873-crore Sagarmala 2.0 port scheme for ten years",
+      "summary": "The Union Cabinet approved Sagarmala 2.0 with a budget of ₹8,872.85 crore for 2026-27 to 2035-36. It will part-fund port-led industry, island ports in Andaman and Nicobar and Lakshadweep, coastal shipping, port modernisation and road and rail links. It aims to add about 160 million tonnes a year of port capacity.",
+      "why": "Funding is tied to reforms by states, and projects will be chosen through a challenge process.",
+      "exam": "Sagarmala is run by the Ministry of Ports, Shipping and Waterways; a maritime research institute is planned at Lothal, Gujarat.",
+      "stat": {
+        "n": "₹8,873 cr",
+        "l": "outlay over ten years"
+      },
+      "sources": [
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/union-cabinet-decisions-december-9-press-briefing-by-piyush-goyal-enn26120904446"
+        },
+        {
+          "name": "Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/cabinet-approves-sagarmala-2-0-scheme-with-rs-8872-cr-outlay-for-10-years"
+        }
+      ]
+    },
+    {
+      "id": "houthi",
+      "cat": "world",
+      "title": "Houthi missile attack on Riyadh's Kingdom Tower area injures 13",
+      "summary": "Yemen's Houthis said they targeted Riyadh's Kingdom Centre tower early on Wednesday. Saudi Civil Defence said 13 people, seven Saudis and six foreign residents, were hurt and property was damaged. The Saudi-led coalition said it intercepted two ballistic missiles. It is the latest in a run of Houthi strikes on Saudi high-rises since November.",
+      "why": "Saudi Arabia is a major oil supplier to India and home to a large Indian workforce.",
+      "stat": {
+        "n": "13",
+        "l": "people injured"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/article-917640"
+        }
+      ]
+    },
+    {
+      "id": "adani-power",
+      "cat": "business",
+      "title": "GQG-linked funds sell Adani Power shares worth ₹10,153 crore",
+      "summary": "Two funds linked to GQG Partners sold about 56 crore Adani Power shares, a 2.91% stake, at an average of ₹181.12 each in bulk deals on Tuesday. The buyers were not disclosed. The stock fell about 5% that day, its biggest one-day drop in more than three months, and edged up early on Wednesday.",
+      "why": "Foreign investors sold a net ₹10,230 crore of Indian shares on Tuesday, the day of the sale.",
+      "stat": {
+        "n": "₹10,153 cr",
+        "l": "value of shares sold"
+      },
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/stocks/adani-power-share-price-recovers-after-5-5-percent-fall-as-gqg-linked-funds-sell-stake-worth-10153-crore/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/amp/markets/stocks/story/adani-power-block-deal-gqg-partners-sells-adani-group-firms-shares-worth-rs-10000-crore-572038-2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "swiggy",
+      "cat": "business",
+      "title": "Swiggy jumps and Eternal hits a 52-week high on reports Instamart will quit 10 cities",
+      "summary": "Swiggy shares rose nearly 10% on Wednesday after reports that its quick-commerce arm Instamart plans to shut operations in around 10 smaller cities to cut costs. Exchanges asked Swiggy to clarify the reports. Rival Eternal, which owns Blinkit, closed 6.17% higher at ₹402.80 and was the top Nifty gainer.",
+      "why": "Investors read it as a sign that the costly quick-commerce price war is easing.",
+      "stat": {
+        "n": "~10%",
+        "l": "Swiggy's intraday gain"
+      },
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/swiggy-shares-jump-10-eternal-hits-52-week-high-heres-why-572078-2026-12-09"
+        },
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/business/news/seiggy-share-price-surge-10pc-after-instamart-set-to-exit-10-cities-to-lower-cost-pressure-10339196"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-9-2026-sensex-nifty-end-marginally-higher-ahead-of-fed-rate-decision"
+        }
+      ]
+    },
+    {
+      "id": "cyclone",
+      "cat": "india",
+      "title": "Cyclone Kaani heads for the Maldives; fishermen warned off south Indian coasts",
+      "summary": "Kaani strengthened into a severe cyclonic storm on Wednesday about 710 km south of Kanniyakumari, IMD said. It is expected to cross the Maldives around Friday evening with winds of 110–120 km/h. It is not forecast to hit India, but IMD has warned of squally seas off south Tamil Nadu, Kerala and Lakshadweep.",
+      "why": "Fishermen have been told to stay out of the affected sea areas until the weekend.",
+      "exam": "The India Meteorological Department (IMD) works under the Ministry of Earth Sciences and is headquartered in New Delhi.",
+      "stat": {
+        "n": "130 km/h",
+        "l": "peak gusts forecast"
+      },
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/cyclonic-storm-kaani-likely-to-intensify-into-severe-cyclonic-storm-imd/"
+        },
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/cyclone-kaani-tracker-to-turn-severe-today-will-it-make-landfall-in-india-imd-forecast-for-southern-states-10339180"
+        },
+        {
+          "name": "Dainik Jagran English",
+          "url": "https://english.dainikjagranmpcg.com/top-stories/cyclone-kaani-update-imd-forecast-maldives-alert/article-49971"
+        }
+      ]
+    },
+    {
+      "id": "israel",
+      "cat": "world",
+      "title": "Israel's Knesset holds a confidence vote today on Gadi Eisenkot's government",
+      "summary": "The vote is set for 2 pm Israel time (5:30 PM IST) on Thursday. Eisenkot's bloc of Yashar, Yesh Atid, Yisrael Beiteinu and the Democrats holds 47 of 120 seats, short of a 61-seat majority, so it needs outside support. The Arab-led Joint List has said it will back the government without joining it.",
+      "why": "If it passes, Benjamin Netanyahu, now caretaker prime minister, moves to the opposition.",
+      "exam": "Israel's parliament, the Knesset, has 120 members.",
+      "stat": {
+        "n": "47/120",
+        "l": "seats held by Eisenkot's bloc"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+        },
+        {
+          "name": "The Media Line",
+          "url": "https://themedialine.org/news/knesset-sets-thursday-confidence-vote-and-swearing-in-ceremony-for-eisenkot-government/"
+        }
+      ]
+    },
+    {
+      "id": "samsung",
+      "cat": "business",
+      "title": "Samsung to buy US cooling firm Modexus for $14.5 billion, its biggest deal",
+      "summary": "Samsung Electronics will buy Modexus Solutions, a Wisconsin-based maker of cooling systems for AI data centres, for $14.5 billion. It is Samsung's largest acquisition, topping its $8 billion purchase of Harman in 2017. The deal needs US regulatory and shareholder approval and is expected to close by mid-2027. Samsung shares fell over 2%.",
+      "why": "Modexus counts all the major US data-centre operators among its customers.",
+      "stat": {
+        "n": "$14.5 bn",
+        "l": "deal value"
+      },
+      "sources": [
+        {
+          "name": "Fast Company (AP)",
+          "url": "https://www.fastcompany.com/91655504/samsung-announces-14-5-billion-acquisition-of-modexus-a-u-s-based-data-cooling-tech-company"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/"
+        }
+      ]
+    },
+    {
+      "id": "broadcom",
+      "cat": "tech",
+      "title": "Broadcom's quarterly revenue nearly doubles to $35.4 billion on AI chip sales",
+      "summary": "Broadcom reported fiscal fourth-quarter revenue of $35.4 billion, up 97% from a year earlier, as AI chip sales rose 245% to $22.3 billion. It forecast about $38.7 billion for the current quarter, double last year's level, and raised its quarterly dividend by 11% to $0.72 a share.",
+      "stat": {
+        "n": "$35.4 bn",
+        "l": "Q4 revenue, up 97%"
+      },
+      "sources": [
+        {
+          "name": "Broadcom (via Stockhouse)",
+          "url": "https://stockhouse.com/news/press-releases/2026/12/09/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-flat-fed-hike-10-year-yield-4-92-percent-december-9-2026"
+        }
+      ]
+    },
+    {
+      "id": "wall-st",
+      "cat": "markets",
+      "title": "Wall Street ends flat after the Fed hike as Micron jumps 11%",
+      "summary": "The S&P 500 closed almost unchanged at about 7,258 and the Dow was flat near 50,735, while the Nasdaq rose 0.2% to 24,063.38 after a choppy session. The 10-year Treasury yield eased. Micron gained about 11%, Microsoft and Tesla fell about 4% each, and Adobe dropped 5.6% after its results.",
+      "stat": {
+        "n": "+0.2%",
+        "l": "Nasdaq, Wednesday US close"
+      },
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-flat-fed-hike-10-year-yield-4-92-percent-december-9-2026"
+        },
+        {
+          "name": "AP (via CMG Plus)",
+          "url": "https://www.cmg-plus.com/2026/12/09/19829/"
+        }
+      ]
+    },
+    {
+      "id": "carlsberg",
+      "cat": "business",
+      "title": "Carlsberg values its India unit at $2.7 billion for a planned IPO",
+      "summary": "Carlsberg has set a valuation of about $2.7 billion, or ₹24,500 crore, for its Indian business, Bloomberg reported, below a $4 billion target reported in November. The IPO will be a sale of up to 86.42 million existing shares, about 15%, by South Asian Breweries, with no new shares. It could launch as early as next week.",
+      "why": "Carlsberg India is the country's second-largest brewer after United Breweries.",
+      "stat": {
+        "n": "$2.7 bn",
+        "l": "reported valuation of India unit"
+      },
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/ipo/carlsberg-values-india-business-at-24-500-crore-ahead-of-planned-ipo-126120900505_1.html"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/carlsberg-said-to-value-india-unit-at-27-billion-for-ipo-bloomberg-reports-5075581"
+        }
+      ]
+    },
+    {
+      "id": "doping",
+      "cat": "sports",
+      "title": "Cabinet backs up to five years' jail for supplying banned drugs to athletes",
+      "summary": "The Union Cabinet on Wednesday approved changes to the National Anti-Doping Act that would make trafficking or supplying banned substances to athletes a crime, punishable by up to five years in jail, a fine of up to ₹2 lakh, or both. Athletes' own violations stay under existing rules. The bill is expected in Parliament's winter session.",
+      "exam": "The World Anti-Doping Agency (WADA) is headquartered in Montreal, Canada.",
+      "stat": {
+        "n": "5 years",
+        "l": "maximum jail term for suppliers"
+      },
+      "sources": [
+        {
+          "name": "Daily Excelsior (PTI)",
+          "url": "https://www.dailyexcelsior.com/india-moves-towards-criminal-action-on-dope-suppliers-cabinet-approves-amendment-to-act"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "when": "Thu 5:30 PM",
+      "text": "Israel's Knesset votes on Gadi Eisenkot's new government."
+    },
+    {
+      "when": "Thu 7:30 PM",
+      "text": "Chess Game 13: a draw makes Sindarov world champion."
+    },
+    {
+      "when": "Thu–Fri",
+      "text": "More states vote on the women's quota amendment, including Odisha and Gujarat on Thursday."
+    },
+    {
+      "when": "10–17 Dec",
+      "text": "PM Modi tours the Czech Republic, Canada, the US (G20 in Miami, 13 Dec) and Belgium."
+    },
+    {
+      "when": "Fri evening",
+      "text": "Cyclone Kaani expected to cross the Maldives."
+    }
+  ]
+}
