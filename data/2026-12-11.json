@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-11",
+  "covers": "10 Dec 2026",
+  "updated": "2026-12-11T05:48:00+05:30",
+  "brief": [
+    {
+      "text": "The women's quota amendment won its 14th state ratification on Thursday and now goes to the President; Kerala voted against.",
+      "story": "quota-bill"
+    },
+    {
+      "text": "Uzbekistan's Javokhir Sindarov drew Game 13 to beat D Gukesh 7.5–5.5 and become world chess champion.",
+      "story": "chess"
+    },
+    {
+      "text": "Sensex fell 673 points and Nifty 0.94% as every sector slid after the US Fed's rate hike.",
+      "story": "mkt"
+    },
+    {
+      "text": "The Dow plunged 1,587 points and the S&P 500 lost 2.91% on rate fears and AI funding worries.",
+      "story": "wall-st"
+    },
+    {
+      "text": "On the first Indian PM visit to the Czech Republic, the two countries became strategic partners and aim to triple trade.",
+      "story": "czech"
+    }
+  ],
+  "markets": {
+    "asof": "Indian close, Thu 10 Dec",
+    "items": [
+      {
+        "k": "Sensex",
+        "v": "83,839.77",
+        "c": "−0.80%",
+        "dir": "down"
+      },
+      {
+        "k": "Nifty 50",
+        "v": "25,719.45",
+        "c": "−0.94%",
+        "dir": "down"
+      },
+      {
+        "k": "Nifty Midcap 100",
+        "v": "",
+        "c": "−0.9%",
+        "dir": "down"
+      },
+      {
+        "k": "Nifty Smallcap 100",
+        "v": "",
+        "c": "−0.9%",
+        "dir": "down"
+      },
+      {
+        "k": "Rupee vs $",
+        "v": "92.75",
+        "c": "−0.18%",
+        "dir": "down"
+      },
+      {
+        "k": "Dow (US close)",
+        "v": "49,149",
+        "c": "−3.13%",
+        "dir": "down"
+      },
+      {
+        "k": "S&P 500 (US close)",
+        "v": "7,047",
+        "c": "−2.91%",
+        "dir": "down"
+      },
+      {
+        "k": "Nasdaq (US close)",
+        "v": "23,334",
+        "c": "−3.03%",
+        "dir": "down"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "quota-bill",
+      "cat": "india",
+      "title": "Women's quota amendment clears 14-state hurdle; Kerala votes against it",
+      "summary": "Odisha, Gujarat, West Bengal and Uttarakhand ratified the Constitution (132nd Amendment) Bill on Thursday, taking the count to 14 of 28 states, the minimum required. Kerala became the first state to reject it. The bill now goes to President Droupadi Murmu for assent, after which a delimitation exercise must follow.",
+      "why": "It would enlarge the Lok Sabha to up to 850 seats and reserve a third of seats for women.",
+      "exam": "The 106th Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam) reserves one-third of Lok Sabha and state assembly seats for women.",
+      "stat": {
+        "n": "14/28",
+        "l": "states ratified; 14 needed"
+      },
+      "sources": [
+        {
+          "name": "Millennium Post",
+          "url": "https://www.millenniumpost.in/nation/132-constitution-amendment-bill-reaches-14-state-threshold-686511"
+        },
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/gujarat-odisha-uttarakhand-ratify-132nd-constitution-amendment-bill-linked-to-womens-reservation-delimitation-of-constituencies/"
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/10-states-ratify-constitution-amendment-bill-gujarat-holds-special-session-chhattisgarh-passes-it-enn26121001212"
+        }
+      ]
+    },
+    {
+      "id": "chess",
+      "cat": "sports",
+      "title": "Sindarov draws Game 13 to take the world chess title from Gukesh, 7.5–5.5",
+      "summary": "Uzbekistan's Javokhir Sindarov became world champion on Thursday after drawing Game 13 against India's D Gukesh in 69 moves near Geneva, taking an unassailable 7.5–5.5 lead in the 14-game match. Sindarov, who turned 21 this week, is the 19th world champion in a line going back to 1886. Gukesh, 20, had held the title since 2024.",
+      "why": "India loses the classical world title two years after Gukesh won it at 18.",
+      "exam": "FIDE, the international chess federation, is headquartered in Lausanne, Switzerland.",
+      "stat": {
+        "n": "7.5–5.5",
+        "l": "final match score"
+      },
+      "sources": [
+        {
+          "name": "Dawn (AFP)",
+          "url": "https://www.dawn.com/news/2050410/uzbekistans-sindarov-wins-world-chess-championship"
+        },
+        {
+          "name": "The Hawk (IANS)",
+          "url": "https://www.thehawk.in/news/sports/cricket/world-chess-championship-gukesh-comes-out-fighting-as-sindarov-wins-title-with-draw"
+        },
+        {
+          "name": "Chessiro",
+          "url": "https://chessiro.com/gukesh-vs-sindarov"
+        }
+      ]
+    },
+    {
+      "id": "mkt",
+      "cat": "markets",
+      "title": "Sensex sheds 673 points as the Fed's rate signal hits IT and Reliance",
+      "summary": "The Sensex fell 672.68 points, or 0.80%, to 83,839.77 and the Nifty 50 lost 0.94% to 25,719.45, ending a four-session winning run. All sectoral indices closed lower, led by IT, down about 1.9%, and metals. Reliance fell about 3.5%, the top Nifty loser. The rupee slipped 17 paise to 92.75 per dollar.",
+      "why": "It was the first Indian session after the US Fed's rate hike and its signal of two more in 2027.",
+      "stat": {
+        "n": "83,840",
+        "l": "Sensex close, down 0.80%"
+      },
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+        },
+        {
+          "name": "The Sen Times (PTI)",
+          "url": "https://thesentimes.com/rupee-falls-17-paise-to-close-at-92-75-against-us-dollar/"
+        },
+        {
+          "name": "The Library",
+          "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-and-nifty-snap-four-day-gain-as-it-and-reliance-drag-after-hawkish-fed-hike-dec-10-2026/"
+        }
+      ]
+    },
+    {
+      "id": "wall-st",
+      "cat": "markets",
+      "title": "Dow plunges 1,587 points as rate worries and AI selling sweep Wall Street",
+      "summary": "The Dow Jones index fell 1,586.58 points, or 3.13%, to 49,148.59 on Thursday, while the S&P 500 lost 2.91% and the Nasdaq 3.03%. Nearly 95% of S&P 500 stocks declined. Investors were unsettled by the Fed's signal of more hikes, stubborn inflation and doubts over funding for AI projects. Nvidia was among the big losers.",
+      "why": "Friday's Indian session is the first to react to this sell-off.",
+      "stat": {
+        "n": "−1,587",
+        "l": "Dow points, Thursday US close"
+      },
+      "sources": [
+        {
+          "name": "Yahoo Finance (AP)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+        },
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+        }
+      ]
+    },
+    {
+      "id": "czech",
+      "cat": "india",
+      "title": "India and Czech Republic become strategic partners, aim to triple trade",
+      "summary": "Narendra Modi became the first Indian prime minister to visit the Czech Republic, holding talks in Prague on Thursday with Prime Minister Andrej Babiš. The two sides raised ties to a strategic partnership and set a five-year goal to triple yearly trade, now over $4 billion. Pacts covered the defence industry, health, sports and mobility.",
+      "why": "Modi next visits Canada, the G20 summit in Miami and Brussels before returning on 17 December.",
+      "exam": "Prague is the capital of the Czech Republic, which became an independent country in 1993.",
+      "stat": {
+        "n": "3x",
+        "l": "trade target within five years"
+      },
+      "sources": [
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://www.deccanherald.com/india/india-czech-republic-elevate-ties-to-strategic-partnership-set-5-year-goal-to-triple-bilateral-trade-4250036"
+        },
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/world/india-czech-republic-exchange-mous-in-presence-of-pm-modi-czech-counterpart-andrej-babis-in-prague"
+        }
+      ]
+    },
+    {
+      "id": "israel",
+      "cat": "world",
+      "title": "Gadi Eisenkot sworn in as Israel's prime minister, ending the Netanyahu era",
+      "summary": "The Knesset approved Gadi Eisenkot's minority government by 58 votes to 50 on Thursday, and he was sworn in as Israel's 15th prime minister. The Arab party Ra'am backed the coalition, and the Joint List's abstention helped it pass. Benjamin Netanyahu moves to the opposition and has vowed to return to power.",
+      "stat": {
+        "n": "58–50",
+        "l": "Knesset confidence vote"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+        }
+      ]
+    },
+    {
+      "id": "us-cpi",
+      "cat": "economy",
+      "title": "US inflation at 3.7% in November, in line with forecasts",
+      "summary": "US consumer prices rose 3.7% from a year earlier in November, matching forecasts, and slipped 0.1% from October as petrol got cheaper. Core inflation, which strips out food and energy, rose to 2.9% from 2.6% in September. Average hourly wages grew about 3% over the year, slower than prices.",
+      "why": "Inflation well above the Fed's 2% goal supports its plan for further rate hikes.",
+      "exam": "The US Bureau of Labor Statistics publishes the US Consumer Price Index; in India, MoSPI's National Statistics Office releases CPI data.",
+      "stat": {
+        "n": "3.7%",
+        "l": "US annual inflation, November"
+      },
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+        },
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+        }
+      ]
+    },
+    {
+      "id": "northeast",
+      "cat": "india",
+      "title": "Cabinet clears ₹30,000-crore five-year plan for Northeast development",
+      "summary": "The Union Cabinet on Wednesday approved ₹30,000 crore for central schemes in the Northeast from 2026-27 to 2030-31. A new PM-DevINE 2.0 merges three existing schemes, including the NESIDS road programme. About ₹20,000 crore is set aside at the start, with up to ₹10,000 crore more in the third year depending on spending. The Centre bears the full cost.",
+      "why": "The money covers roads, health, education, power and digital links across all eight northeastern states.",
+      "exam": "The North Eastern Council, the regional planning body for the eight northeastern states, is headquartered in Shillong, Meghalaya.",
+      "stat": {
+        "n": "₹30,000 cr",
+        "l": "outlay, 2026-27 to 2030-31"
+      },
+      "sources": [
+        {
+          "name": "The Assam Tribune",
+          "url": "https://assamtribune.com/north-east/centre-approves-five-year-rs-30000-cr-development-plan-for-northeast-1623760"
+        },
+        {
+          "name": "Organiser",
+          "url": "https://organiser.org/2026/12/10/431688/bharat/pm-devine-2-0-union-cabinet-approves-rs-30000-crore-package-for-northeast-development/"
+        }
+      ]
+    },
+    {
+      "id": "sail-ofs",
+      "cat": "business",
+      "title": "Government's SAIL stake sale draws 6.74 times demand from institutions",
+      "summary": "The government's offer for sale in Steel Authority of India drew bids for 6.74 times the shares on offer to non-retail investors on Thursday, at a floor price of ₹148. It used the green-shoe option to double the sale from 3.5% to 7% of the company. Retail investors can bid on Friday.",
+      "why": "At the floor price, the full 7% sale would raise about ₹4,279 crore.",
+      "exam": "DIPAM, under the Union Finance Ministry, manages the government's stake sales in public sector companies.",
+      "stat": {
+        "n": "6.74x",
+        "l": "non-retail demand on day one"
+      },
+      "sources": [
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/stocks/sail-ofs-govt-to-exercise-full-greenshoe-option-after-6-74x-subscription-on-day-1-retail-bidding-on-dec-11/article-204846/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-150-pts-sail-encube-ethicals-mphasis-hfcl-coal-india-among-top-stocks-in-focus-572251-2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "jsw-mg",
+      "cat": "business",
+      "title": "JSW to lift MG Motor India stake to 47.5%, overtaking China's SAIC",
+      "summary": "JSW Group will raise its holding in JSW MG Motor India from 35% to 47.5%, while China's SAIC Motor will cut its stake from 49% to 38.7%. Indian shareholders will together own 61.3%, and JSW is expected to hold 60% of voting rights. The deal needs approval from regulators, including the competition watchdog.",
+      "why": "JSW will also put in fresh capital to expand the carmaker's Halol plant in Gujarat.",
+      "exam": "The Competition Commission of India (CCI) reviews large mergers and acquisitions under the Competition Act, 2002.",
+      "stat": {
+        "n": "47.5%",
+        "l": "JSW's new stake, up from 35%"
+      },
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/industry/auto/jsw-to-raise-stake-in-mg-motor-india-to-47-5-overtake-china-s-saic-motor-126121001374_1.html"
+        },
+        {
+          "name": "World Today News",
+          "url": "https://www.world-today-news.com/jsw-group-to-raise-stake-in-mg-motor-india-to-47-5-and-secure-60-voting-rights/"
+        }
+      ]
+    },
+    {
+      "id": "nvidia",
+      "cat": "tech",
+      "title": "Nvidia shares slide after its delayed filing reveals weak internal controls",
+      "summary": "Nvidia's late quarterly report, filed on Wednesday, admitted material weaknesses in its financial reporting controls, including poor handling of whistleblower complaints. It did not restate any results. The filing also disclosed a US grand jury subpoena linked to a Singapore customer. The shares fell more than 4% on Thursday.",
+      "why": "Nvidia is the leading maker of AI chips, so its troubles weigh on tech stocks worldwide.",
+      "stat": {
+        "n": "10-Q",
+        "l": "delayed quarterly filing"
+      },
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/nvidias-10q-the-bad-the-ugly-and-what-the-market-may-be-getting-wrong-5080045"
+        },
+        {
+          "name": "KuCoin News",
+          "url": "https://www.kucoin.com/news/flash/nvidia-stock-drops-3-5-as-delayed-10-q-report-reveals-material-internal-control-deficiencies"
+        }
+      ]
+    },
+    {
+      "id": "putin",
+      "cat": "world",
+      "title": "Putin says the Ukraine war will end only when Russia takes all of Donbas",
+      "summary": "At his annual year-end news conference on Thursday, Vladimir Putin said the fighting would stop only once Russia controls the whole of eastern Ukraine's Donbas region, which he called inevitable. He promised to strengthen Russian forces in Kaliningrad and pointed to the size of Russia's nuclear arsenal. US-backed peace talks remain stalled.",
+      "exam": "Kaliningrad is a Russian exclave on the Baltic Sea, lying between Poland and Lithuania.",
+      "stat": {
+        "n": "Donbas",
+        "l": "Putin's condition to end the war"
+      },
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
+        },
+        {
+          "name": "With Ukraine",
+          "url": "https://withua.org/news/ukraine-brief-2026-12-10/"
+        }
+      ]
+    },
+    {
+      "id": "cyclone",
+      "cat": "world",
+      "title": "Cyclone Kaani set to cross the Maldives today with winds up to 120 km/h",
+      "summary": "Severe cyclonic storm Kaani was expected to cross the southern Maldives near Laamu atoll between Friday morning and noon, with sustained winds of 110–120 km/h gusting to 130 km/h, IMD said. A storm surge of 1.5 to 2.5 metres could flood low-lying areas. Diving and water sports have been halted and fishing suspended.",
+      "exam": "Malé is the capital of the Maldives, an Indian Ocean nation made up of 26 atolls.",
+      "stat": {
+        "n": "2.5 m",
+        "l": "possible storm surge"
+      },
+      "sources": [
+        {
+          "name": "Good Morning Maldives",
+          "url": "https://www.goodmorningmaldives.com/live/depression-maldives-cyclonic-storm-december-2026"
+        },
+        {
+          "name": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/has-a-cyclone-ever-hit-the-maldives-why-kaani-is-rare-low-lying-islands"
+        },
+        {
+          "name": "Republic World",
+          "url": "https://www.republicworld.com/india/cyclonic-storm-kaani-developing-in-the-indian-ocean-white-alert-issued-in-the-maldives-2026-12-10-142980"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "when": "Fri 11 Dec",
+      "text": "Retail investors bid in the government's SAIL stake sale at a floor price of ₹148."
+    },
+    {
+      "when": "11–12 Dec",
+      "text": "PM Modi in Canada for talks with Prime Minister Mark Carney in Ottawa."
+    },
+    {
+      "when": "Sun 13 Dec",
+      "text": "India vs Sri Lanka, 1st ODI, in Visakhapatnam."
+    },
+    {
+      "when": "14–15 Dec",
+      "text": "G20 Leaders' Summit in Miami, attended by PM Modi."
+    },
+    {
+      "when": "14–16 Dec",
+      "text": "Carlsberg India's IPO, a share sale by its parent, is expected to be open."
+    }
+  ]
+}
