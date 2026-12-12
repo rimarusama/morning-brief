@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-12",
+  "covers": "11 Dec 2026",
+  "updated": "2026-12-12T05:48:00+05:30",
+  "brief": [
+    {
+      "text": "PM Modi arrived in Canada on his first bilateral visit in a decade and meets Mark Carney in Ottawa today.",
+      "story": "modi-canada"
+    },
+    {
+      "text": "Sensex rebounded 765 points to 84,605 and Nifty rose 0.79% as banks and autos rallied.",
+      "story": "mkt"
+    },
+    {
+      "text": "Brent crude sank 6% to $84.77 on hopes of easing tension over Iran.",
+      "story": "oil"
+    },
+    {
+      "text": "Tata Sons told the RBI it will list within 180 days of getting shareholder approval.",
+      "story": "tata-sons"
+    },
+    {
+      "text": "Harmanpreet Kaur's 131, her first Test hundred, put India 181 ahead against South Africa.",
+      "story": "harmanpreet"
+    }
+  ],
+  "markets": {
+    "asof": "Indian close, Fri 11 Dec",
+    "items": [
+      {
+        "k": "Sensex",
+        "v": "84,605.19",
+        "c": "+0.91%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty 50",
+        "v": "25,921.80",
+        "c": "+0.79%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty Midcap 100",
+        "v": "",
+        "c": "+0.13%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty Smallcap 100",
+        "v": "",
+        "c": "−0.40%",
+        "dir": "down"
+      },
+      {
+        "k": "Rupee vs $",
+        "v": "92.45",
+        "c": "+0.30%",
+        "dir": "up"
+      },
+      {
+        "k": "Brent crude ($/bbl)",
+        "v": "84.77",
+        "c": "−6.0%",
+        "dir": "down"
+      },
+      {
+        "k": "Dow (US close)",
+        "v": "48,994",
+        "c": "−0.31%",
+        "dir": "down"
+      },
+      {
+        "k": "S&P 500 (US close)",
+        "v": "7,066",
+        "c": "+0.28%",
+        "dir": "up"
+      },
+      {
+        "k": "Nasdaq (US close)",
+        "v": "23,588",
+        "c": "+1.09%",
+        "dir": "up"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "modi-canada",
+      "cat": "india",
+      "title": "Modi lands in Canada on first bilateral visit in a decade; trade pact in sight",
+      "summary": "PM Narendra Modi reached Toronto on Friday, where Foreign Minister Anita Anand and Trade Minister Maninder Sidhu received him, and was due to address the diaspora at the Rogers Centre. He meets Mark Carney in Ottawa on Saturday, with both sides aiming to finalise a trade deal after ties broke down over the 2023 Nijjar killing.",
+      "why": "The two countries plan to more than double two-way trade to C$70 billion by 2030.",
+      "exam": "Ottawa, in the province of Ontario, is the capital of Canada.",
+      "stat": {
+        "n": "C$70 bn",
+        "l": "trade target for 2030"
+      },
+      "sources": [
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/usa-news/a-warm-homecoming-torontos-indian-diaspora-hails-pm-modis-visit-as-bright-new-chapter-in-india-canada-ties"
+        },
+        {
+          "name": "Canadian Affairs (AFP)",
+          "url": "https://www.canadianaffairs.news/2026/12/11/modi-lands-in-canada-as-critics-accuse-carney-of-appeasement/"
+        },
+        {
+          "name": "WebIndia123",
+          "url": "https://news.webindia123.com/news/Articles/World/20261212/4531579.html"
+        }
+      ]
+    },
+    {
+      "id": "mkt",
+      "cat": "markets",
+      "title": "Sensex recovers 765 points as banks and autos rally; rupee firms to 92.45",
+      "summary": "The Sensex rose 765.42 points, or 0.91%, to 84,605.19 and the Nifty 50 gained 0.79% to 25,921.80 on Friday, shaking off early losses after Wall Street's slide. Auto, private bank and realty shares led, with Tata Motors PV and Axis Bank the top Nifty gainers, while IT and metals fell. The rupee rose 28 paise to 92.45.",
+      "why": "Cheaper crude and foreign buying outweighed worries over the US Fed's rate hike.",
+      "stat": {
+        "n": "84,605",
+        "l": "Sensex close, up 0.91%"
+      },
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"
+        },
+        {
+          "name": "The Sen Times (PTI)",
+          "url": "https://thesentimes.com/rupee-rises-by-28-paise-to-92-45-against-us-dollar-on-softer-crude-oil-prices/"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide"
+        }
+      ]
+    },
+    {
+      "id": "oil",
+      "cat": "economy",
+      "title": "Oil sinks 6% to its lowest since August on hopes of a calmer Iran conflict",
+      "summary": "Brent crude settled at $84.77 a barrel on Friday, down $5.41 or 6%, and US crude fell 5.75% to $77.20. Traders bet on easing tensions after the US House narrowly backed a resolution to halt the war on Iran unless Congress approves it, and after Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister.",
+      "why": "India imports most of its crude, so cheaper oil eases pressure on inflation and the rupee.",
+      "exam": "Brent, the main global oil price benchmark, is named after an oilfield in the North Sea.",
+      "stat": {
+        "n": "$84.77",
+        "l": "Brent settlement, down 6%"
+      },
+      "sources": [
+        {
+          "name": "Euronext (Reuters)",
+          "url": "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
+        },
+        {
+          "name": "Globaleye24",
+          "url": "https://globaleye24.com/news/oil-settles-about-6-pct-lower-on-friday-4845"
+        },
+        {
+          "name": "AOL (Yahoo Finance)",
+          "url": "https://www.aol.com/articles/oil-prices-plunge-four-month-153606000.html"
+        }
+      ]
+    },
+    {
+      "id": "tata-sons",
+      "cat": "business",
+      "title": "Tata Sons tells RBI it will list within 180 days of shareholder approval",
+      "summary": "Tata Sons wrote to the Reserve Bank on Thursday, a day before a three-month deadline, saying it would meet the rule requiring it to list and would hold an IPO within 180 days of shareholder approval. It said court and other orders make calling a shareholder meeting hard. Tata Trusts chairman Noel Tata opposes the listing.",
+      "why": "The RBI classes Tata Sons as an upper-layer NBFC, a category that must list on the stock market.",
+      "exam": "Under the RBI's scale-based regulation, NBFCs are sorted into base, middle, upper and top layers.",
+      "stat": {
+        "n": "180 days",
+        "l": "listing window after shareholder nod"
+      },
+      "sources": [
+        {
+          "name": "The Federal (PTI)",
+          "url": "https://thefederal.com/category/business/tata-sons-rbi-listing-within-180-days-of-shareholder-approval-265764"
+        },
+        {
+          "name": "Outlook Business",
+          "url": "https://www.outlookbusiness.com/corporate/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod"
+        }
+      ]
+    },
+    {
+      "id": "harmanpreet",
+      "cat": "sports",
+      "title": "Harmanpreet's maiden Test hundred gives India a 181-run lead in Gqeberha",
+      "summary": "Harmanpreet Kaur made 131, her first Test century, as India scored 457 in reply to South Africa's 276 in the one-off women's Test. Debutant Caitlin Wyngaard took five wickets. Openers Laura Wolvaardt (70) and Alexandra Candler (54) then took South Africa to 159 for 2 at stumps on Friday, 22 behind, with one day left.",
+      "why": "She now has international hundreds in all three formats: Test, ODI and T20.",
+      "stat": {
+        "n": "131",
+        "l": "Harmanpreet's maiden Test hundred"
+      },
+      "sources": [
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-3-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
+        },
+        {
+          "name": "CricTracker",
+          "url": "https://www.crictracker.com/cricket-news/harmanpreet-kaur-brings-up-maiden-test-hundred-at-37-years-and-277-days-3312/"
+        }
+      ]
+    },
+    {
+      "id": "cyclone",
+      "cat": "world",
+      "title": "Cyclone Kaani makes rare Maldives landfall, the first since 1878; little damage",
+      "summary": "Cyclone Kaani crossed the southern atolls of the Maldives early on Friday, the first major storm to strike the country directly since 1878, according to its weather agency. There were no reports of significant damage or deaths, though some islands flooded and residents were moved to shelters. India's weather office expects it to weaken into a depression by Saturday.",
+      "exam": "The IMD's Regional Specialised Meteorological Centre in New Delhi tracks and names cyclones over the North Indian Ocean.",
+      "stat": {
+        "n": "1878",
+        "l": "last major storm landfall"
+      },
+      "sources": [
+        {
+          "name": "WSLS (AP)",
+          "url": "https://www.wsls.com/news/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported/"
+        },
+        {
+          "name": "Beinsure",
+          "url": "https://beinsure.com/news/cyclone-kaani-hits-maldives-major-tropical-storm/"
+        }
+      ]
+    },
+    {
+      "id": "oyo-ipo",
+      "cat": "business",
+      "title": "OYO parent PRISM's ₹3,350-crore IPO is 40% subscribed on day one",
+      "summary": "PRISM, the parent of hotel booking platform OYO, opened its initial public offering on Friday at ₹12 to ₹13 a share. The ₹3,350-crore issue is made up entirely of new shares, with no sale by existing investors. Bids covered 40% of the shares on offer by the end of the first day. The issue closes on 15 December.",
+      "why": "The shares are due to list on the BSE and NSE on 18 December.",
+      "exam": "In an IPO, a fresh issue raises money for the company, while an offer for sale pays existing shareholders.",
+      "stat": {
+        "n": "₹3,350 cr",
+        "l": "issue size, all fresh shares"
+      },
+      "sources": [
+        {
+          "name": "PL Capital",
+          "url": "https://www.plindia.com/news/oyo-ipo-of-%E2%82%B93350-crore-opens-today-at-%E2%82%B912-13-price-band/"
+        },
+        {
+          "name": "TradingView (Moneycontrol)",
+          "url": "https://www.tradingview.com/news/moneycontrol:50bb9d29b094b:0-oyo-ipo-subscribed-40-on-day-1-retail-portion-booked-47-employee-quota-3-times/"
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://etvbharat.com/en/business/oravel-stays-oyo-ipo-opens-for-subscription-anchor-investors-price-allotment-listing-details-enn26121101996"
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "cat": "economy",
+      "title": "India's forex reserves dip $802 million to $698.59 billion despite gold gains",
+      "summary": "India's foreign exchange reserves fell $802 million to $698.59 billion in the week to 4 December, RBI data released on Friday showed. Foreign currency assets dropped $5.46 billion, while gold holdings rose $4.74 billion to $95.93 billion as prices climbed. Reserves are about $87 billion below the record $785.7 billion reached in September.",
+      "exam": "India's foreign exchange reserves are managed by the Reserve Bank of India, set up in 1935 and headquartered in Mumbai.",
+      "stat": {
+        "n": "$698.59 bn",
+        "l": "reserves, week to 4 Dec"
+      },
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/finance/news/india-s-forex-kitty-drops-by-802-million-to-698-59-billion-rbi-data-126121100874_1.html"
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/business/forex-reserves-decline-usd-802-million-to-usd-698-59-billion"
+        }
+      ]
+    },
+    {
+      "id": "wall-st",
+      "cat": "markets",
+      "title": "Broadcom lifts the Nasdaq 1.1% on Friday, but Wall Street ends the week lower",
+      "summary": "The Nasdaq rose 1.09% to 23,587.96 and the S&P 500 added 0.28% to 7,066.17 as chip stocks rebounded, led by a near 9% jump in Broadcom on its upbeat AI chip outlook. The Dow slipped 0.31% to 48,993.88 as energy shares fell with oil. All three indices still lost ground over the week.",
+      "why": "Monday's Indian session will be the first to react to Friday's US moves.",
+      "stat": {
+        "n": "+8.7%",
+        "l": "Broadcom shares, Friday"
+      },
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+        }
+      ]
+    },
+    {
+      "id": "high-seas",
+      "cat": "india",
+      "title": "Cabinet approves India's ratification of the UN High Seas Treaty",
+      "summary": "The Union Cabinet has approved India's ratification of the BBNJ Agreement, the UN treaty to protect marine life in waters beyond national jurisdiction, which cover nearly 65% of the world's oceans. India signed the pact in September 2024. It came into force globally in January 2026, and its first conference of parties meets in New York from 11 January.",
+      "exam": "BBNJ means Biodiversity Beyond National Jurisdiction; it is the third implementing agreement under UNCLOS, the 1982 Law of the Sea convention.",
+      "stat": {
+        "n": "65%",
+        "l": "share of oceans covered"
+      },
+      "sources": [
+        {
+          "name": "PIB",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874&reg=3&lang=1"
+        },
+        {
+          "name": "Swarajya",
+          "url": "https://swarajyamag.com/politics/modi-cabinet-approves-un-high-seas-treaty-ratification-giving-india-a-greater-say-in-governance-of-nearly-65-per-cent-of-worlds-oceans"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "cat": "markets",
+      "title": "Gold falls about ₹4,000 per 10 grams after the Fed's hike; silver slides",
+      "summary": "Gold prices dropped sharply in India on Friday. The IBJA benchmark for 999 gold fell ₹4,012 to ₹1,25,145 per 10 grams in the morning, and 24-carat retail rates slipped ₹3,980 to about ₹1,27,200. The IBJA silver rate lost ₹8,617 a kg. Reports linked the fall to the US Fed's rate rise and its signal of more tightening.",
+      "exam": "IBJA, the India Bullion and Jewellers Association, publishes daily benchmark rates for gold and silver.",
+      "stat": {
+        "n": "−₹4,012",
+        "l": "IBJA gold, per 10 grams"
+      },
+      "sources": [
+        {
+          "name": "The United Indian",
+          "url": "https://www.theunitedindian.com/news/gold-rate-today-silver-prices-december-11-2026"
+        },
+        {
+          "name": "Goodreturns",
+          "url": "https://www.goodreturns.in/news/gold-rates-today-december-11-gold-price-india-crashes-rs-39800-24k-22k-18k-rates-chennai-city-wise-1553043.html"
+        }
+      ]
+    },
+    {
+      "id": "time-poy",
+      "cat": "tech",
+      "title": "Time names Anthropic chief Dario Amodei its 2026 Person of the Year",
+      "summary": "Time magazine named Dario Amodei, co-founder and chief executive of AI company Anthropic, its 2026 Person of the Year on Thursday. The magazine said he had given voice to both the promise and the risks of the AI age. Amodei, 43, co-founded Anthropic in 2021 after leaving OpenAI; the company began trading on the Nasdaq in November.",
+      "exam": "Time magazine first picked a 'Man of the Year' for 1927, choosing aviator Charles Lindbergh.",
+      "stat": {
+        "n": "Time",
+        "l": "2026 Person of the Year"
+      },
+      "sources": [
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/media-platforms/journalism/time-person-of-the-year-2026-dario-amodei/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "when": "Sat 12 Dec",
+      "text": "PM Modi holds talks with Mark Carney in Ottawa; trade and energy agreements are expected."
+    },
+    {
+      "when": "Sat 4:00 PM",
+      "text": "MoSPI releases India's retail inflation (CPI) figures for November."
+    },
+    {
+      "when": "Sun 13 Dec",
+      "text": "India vs Sri Lanka, 1st ODI, in Visakhapatnam."
+    },
+    {
+      "when": "14–15 Dec",
+      "text": "G20 Leaders' Summit in Miami, attended by PM Modi."
+    },
+    {
+      "when": "Tue 15 Dec",
+      "text": "Bidding closes for the ₹3,350-crore IPO of OYO parent PRISM."
+    }
+  ]
+}
