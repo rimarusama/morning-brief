@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-13",
+  "covers": "12 Dec 2026",
+  "updated": "2026-12-13T05:47:00+05:30",
+  "brief": [
+    {
+      "text": "India and Canada finished talks on a trade pact cutting barriers on over 95% of trade, and signed defence deals.",
+      "story": "india-canada-cepa"
+    },
+    {
+      "text": "The women's quota and delimitation laws are now notified; Lok Sabha seats will rise to 850, a third for women.",
+      "story": "women-quota-law"
+    },
+    {
+      "text": "Sun Pharma completed its $11.75 billion purchase of US drugmaker Organon, which leaves the New York Stock Exchange.",
+      "story": "sun-pharma-organon"
+    },
+    {
+      "text": "India's men and women both won the first FIH Youth Hockey5s World Cup in Cairo.",
+      "story": "hockey5s-double"
+    },
+    {
+      "text": "The Sensex rose 808 points over the week to 84,605 as domestic funds bought and crude oil fell.",
+      "story": "markets-week"
+    }
+  ],
+  "markets": {
+    "asof": "Indian close, Fri 11 Dec",
+    "items": [
+      {
+        "k": "Sensex",
+        "v": "84,605.19",
+        "c": "+0.91%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty 50",
+        "v": "25,921.80",
+        "c": "+0.79%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty Midcap 100",
+        "v": "",
+        "c": "+0.13%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty Smallcap 100",
+        "v": "",
+        "c": "−0.40%",
+        "dir": "down"
+      },
+      {
+        "k": "Rupee vs $",
+        "v": "92.45",
+        "c": "+0.30%",
+        "dir": "up"
+      },
+      {
+        "k": "Brent crude ($/bbl)",
+        "v": "84.77",
+        "c": "−6.0%",
+        "dir": "down"
+      },
+      {
+        "k": "Dow (US close)",
+        "v": "48,994",
+        "c": "−0.31%",
+        "dir": "down"
+      },
+      {
+        "k": "S&P 500 (US close)",
+        "v": "7,066",
+        "c": "+0.28%",
+        "dir": "up"
+      },
+      {
+        "k": "Nasdaq (US close)",
+        "v": "23,588",
+        "c": "+1.09%",
+        "dir": "up"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "india-canada-cepa",
+      "cat": "india",
+      "title": "India and Canada conclude trade pact talks, sign defence and security deals",
+      "summary": "PM Modi and Mark Carney announced in Ottawa on Saturday that negotiations on a Comprehensive Economic Partnership Agreement were complete. Once fully in force, it will remove or lower barriers on more than 95% of two-way trade. The leaders also signed a defence cooperation arrangement, an information security pact and deals on customs, food safety and migration.",
+      "why": "The deal took under a year to negotiate, after talks collapsed in 2023 over the killing of a Sikh activist.",
+      "exam": "CEPA stands for Comprehensive Economic Partnership Agreement; India has similar pacts with the UAE, Japan and South Korea.",
+      "stat": {
+        "n": "95%+",
+        "l": "of trade to see barriers cut"
+      },
+      "sources": [
+        {
+          "name": "Government of Canada (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/news/prime-minister-carney-deepens-partnership-234600646.html"
+        },
+        {
+          "name": "BNN Bloomberg (The Canadian Press)",
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/12/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/"
+        }
+      ]
+    },
+    {
+      "id": "women-quota-law",
+      "cat": "india",
+      "title": "Women's quota and delimitation laws notified; Lok Sabha to grow to 850 seats",
+      "summary": "President Droupadi Murmu gave assent to the Constitution (132nd Amendment) and two related bills, and the Centre notified them on Saturday after Uttar Pradesh became the latest state to ratify. Lok Sabha seats will rise from 543 to 850, with a third reserved for women, and the quota is expected to apply from the 2029 general election.",
+      "why": "A Delimitation Commission headed by a Supreme Court judge is to be notified this month to redraw constituencies.",
+      "exam": "Women's reservation was first written into the Constitution by the 106th Amendment in 2023, the Nari Shakti Vandan Adhiniyam.",
+      "stat": {
+        "n": "850",
+        "l": "Lok Sabha seats, up from 543"
+      },
+      "sources": [
+        {
+          "name": "IANS",
+          "url": "https://ianslive.in/president-murmu-clears-womens-quota-laws--20261212180548"
+        },
+        {
+          "name": "Sambad English (IANS)",
+          "url": "https://sambadenglish.com/national-international-news/india/president-murmu-gives-assent-to-delimitation-bill-linked-to-womens-reservation-12902637"
+        }
+      ]
+    },
+    {
+      "id": "sun-pharma-organon",
+      "cat": "business",
+      "title": "Sun Pharma completes $11.75 billion takeover of US drugmaker Organon",
+      "summary": "Sun Pharmaceutical closed its all-cash purchase of Organon on Friday, paying $14 a share, months earlier than first planned. The US maker of women's health drugs and biosimilars leaves the New York Stock Exchange and becomes a Sun subsidiary. Sun says the deal puts it among the world's 25 largest drugmakers by market value.",
+      "why": "Sun targets $350 million a year in cost savings by the fourth year and is funding the deal partly with bank loans.",
+      "exam": "Sun Pharma was founded by Dilip Shanghvi in 1983; it bought Ranbaxy in 2014.",
+      "stat": {
+        "n": "$11.75 bn",
+        "l": "deal value including debt"
+      },
+      "sources": [
+        {
+          "name": "Sun Pharma release (BioSpace)",
+          "url": "https://www.biospace.com/press-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html"
+        },
+        {
+          "name": "Billionaires.Africa",
+          "url": "https://www.billionaires.africa/2026/12/12/indian-billionaire-dilip-shanghvis-sun-pharma-completes-11-75-billion-organon-takeover/"
+        }
+      ]
+    },
+    {
+      "id": "markets-week",
+      "cat": "markets",
+      "title": "Sensex gains 808 points over the week as falling crude offsets Fed worries",
+      "summary": "The Sensex ended the week of 7 to 11 December up 808.25 points, or 0.96%, at 84,605.19, and the Nifty 50 rose 222.90 points to 25,921.80. IT stocks led the gains, while Reliance and Adani Enterprises fell. Domestic funds bought heavily as foreign investors sold, cushioning the hit from the US Fed's rate hike.",
+      "why": "Markets reopen on Monday with November inflation data and the G20 summit in focus.",
+      "stat": {
+        "n": "+808",
+        "l": "Sensex points gained this week"
+      },
+      "sources": [
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/stocks/weekly-wrap-sensex-gains-1-nifty-50-ends-at-25-921-this-week-large-cap-stocks-outperform-check-top-movers/article-204940/"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/sensex-gains-808-points-to-84605-as-5percent-crude-crash-and-rs18000-crore-dii-buying-offset-feds-hawkish-2027-rate-signal"
+        }
+      ]
+    },
+    {
+      "id": "cpi-preview",
+      "cat": "economy",
+      "title": "Economists see November retail inflation near 6.3%, above the RBI's comfort zone",
+      "summary": "A Wall Street Journal poll of six economists puts India's November retail inflation at 6.3%, up from 6.09% in October, while Union Bank of India projects 6.33%. Both point to dearer food, with cereals and pulses rising fastest. A second month above 6% would again breach the upper end of the RBI's tolerance band.",
+      "exam": "India's retail inflation (CPI) data is compiled and released by MoSPI, the Ministry of Statistics and Programme Implementation.",
+      "stat": {
+        "n": "6.3%",
+        "l": "poll forecast for November CPI"
+      },
+      "sources": [
+        {
+          "name": "SquawkNews (WSJ poll)",
+          "url": "https://squawknews.com/news/1048518-india-inflation-likely-picked-up-in-november-poll-shows-market-talk"
+        },
+        {
+          "name": "RetailNews Asia",
+          "url": "https://retailnews.asia/india-retail-inflation-projected-to-hit-6-33-in-november"
+        }
+      ]
+    },
+    {
+      "id": "mp-ucc",
+      "cat": "india",
+      "title": "Madhya Pradesh becomes fourth state with a Uniform Civil Code after President's assent",
+      "summary": "President Droupadi Murmu has approved the Madhya Pradesh Uniform Civil Code Bill, 2026, Chief Minister Mohan Yadav said. The law makes marriage registration compulsory, bans polygamy and triple talaq, and requires live-in couples to register within a month. Sons and daughters get equal inheritance rights, and Scheduled Tribes are exempt.",
+      "why": "Madhya Pradesh follows Uttarakhand, Gujarat and Assam in adopting a state-level civil code.",
+      "exam": "Article 44 of the Constitution, a Directive Principle of State Policy, asks the state to secure a Uniform Civil Code.",
+      "stat": {
+        "n": "4th",
+        "l": "state to get a UCC law"
+      },
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/president-gives-assent-to-madhya-pradesh-uniform-civil-code-bill-2026/"
+        }
+      ]
+    },
+    {
+      "id": "hockey5s-double",
+      "cat": "sports",
+      "title": "India win both titles at the first FIH Youth Hockey5s World Cup in Cairo",
+      "summary": "India's men beat South Africa 8–5 and the women edged Ukraine 3–2 in Saturday's finals of the inaugural FIH Youth Hockey5s World Cup in Cairo. Kiran Ekka, Geethasri Nammi and Nousheen Naz scored in the women's comeback after an early Ukrainian goal. Both Indian sides finished the event unbeaten.",
+      "exam": "Hockey5s is a five-a-side version of hockey; the FIH, the sport's world body, is headquartered in Lausanne, Switzerland.",
+      "stat": {
+        "n": "8–5",
+        "l": "men's final win over South Africa"
+      },
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/both-indian-mens-and-womens-teams-win-youth-hockey-world-cup-titles/"
+        },
+        {
+          "name": "The Hans India (IANS)",
+          "url": "https://www.thehansindia.com/sports/youth-hockey5s-world-cup-indian-mens-and-womens-teams-crowned-winners-in-cairo-1150948"
+        }
+      ]
+    },
+    {
+      "id": "womens-test-draw",
+      "cat": "sports",
+      "title": "India hang on for a draw in the Gqeberha Test after a late collapse",
+      "summary": "Set 178 to win in 28 overs after South Africa declared at 358 for 6, India slid from 80 for 2 to 88 for 6 as left-arm spinner Nonkululeko Mlaba took three wickets. Harmanpreet Kaur and Sneh Rana then blocked out the remaining overs, ending on 103 for 6.",
+      "why": "India had led by 181 on first innings after Harmanpreet's maiden Test century.",
+      "stat": {
+        "n": "103/6",
+        "l": "India's score at the close"
+      },
+      "sources": [
+        {
+          "name": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/sports/sa-vs-ind-women-one-off-test-ends-in-a-draw/story"
+        },
+        {
+          "name": "ap7am (IANS)",
+          "url": "https://ap7am.com/en/141274/one-off-test-india-hold-on-for-draw-in-gqeberha-after-late-collapse-against-south-africa"
+        }
+      ]
+    },
+    {
+      "id": "g20-miami",
+      "cat": "world",
+      "title": "G20 leaders meet at Trump's Doral resort from Monday; Xi attends, Putin stays away",
+      "summary": "The 21st G20 leaders' summit opens on Monday at Trump National Doral near Miami, with the US presidency focused on cutting regulation, securing energy supplies and AI. China's Xi Jinping will attend, while Russia sends Foreign Minister Sergey Lavrov. South Africa, a member, was not invited after a dispute with Washington.",
+      "why": "Leaders are also expected to discuss oil prices and energy supply.",
+      "exam": "G20 leaders' summits began in 2008 in Washington; India hosted the 2023 summit in New Delhi.",
+      "stat": {
+        "n": "21st",
+        "l": "G20 leaders' summit"
+      },
+      "sources": [
+        {
+          "name": "WSMV (Gray DC)",
+          "url": "https://www.wsmv.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/"
+        },
+        {
+          "name": "Chicago Council on Global Affairs",
+          "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+        }
+      ]
+    },
+    {
+      "id": "gpt-astra",
+      "cat": "tech",
+      "title": "OpenAI releases GPT-6.3 Astra, adding audio and video understanding",
+      "summary": "OpenAI launched GPT-6.3 Astra on Friday, less than a month after GPT-6.2. The model can directly process sound and video, and a new Persistent mode in Codex and the API lets it work on one task for hours, sometimes over a day. It is rolling out to paid ChatGPT plans with API prices unchanged.",
+      "why": "Chief executive Sam Altman acknowledged users disliked parts of GPT-6.2 and said the team acted on feedback.",
+      "stat": {
+        "n": "3x",
+        "l": "Astra usage for Plus, Pro, Business"
+      },
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+        },
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+        },
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+        }
+      ]
+    },
+    {
+      "id": "belgium-pm-resigns",
+      "cat": "world",
+      "title": "Belgian PM Bart De Wever resigns after a year-long budget deadlock",
+      "summary": "Bart De Wever handed in his government's resignation on Saturday after his five-party coalition failed to agree how to cut the deficit by 10 billion euros by 2029. King Philippe accepted it and asked the government to stay on as caretaker. De Wever had led Belgium since February 2025.",
+      "exam": "Brussels, the capital of Belgium, hosts the headquarters of NATO and the European Union's main institutions.",
+      "stat": {
+        "n": "€10 bn",
+        "l": "deficit cut sought by 2029"
+      },
+      "sources": [
+        {
+          "name": "ABC News Australia (AP)",
+          "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428"
+        },
+        {
+          "name": "NY1 (AP)",
+          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/12/belgian-prime-minister-bart-de-wever-resigns-after-failing-to-break-budget-deadlock"
+        }
+      ]
+    },
+    {
+      "id": "us-shutdown-averted",
+      "cat": "world",
+      "title": "US Senate passes stopgap funding bill, averting a government shutdown",
+      "summary": "The US Senate approved a House-passed stopgap bill on Friday night, hours before funding was due to run out, keeping most federal agencies open until 19 March. President Trump has said he will sign it. A Democratic bid to force a vote on limiting money for offensive operations in the Iran war was blocked.",
+      "why": "Democrats take control of both chambers when the new Congress is sworn in on 3 January.",
+      "stat": {
+        "n": "19 March",
+        "l": "new deadline for most agencies"
+      },
+      "sources": [
+        {
+          "name": "The Baltimore Banner (AP)",
+          "url": "https://www.thebanner.com/politics-power/national-politics/government-shutdown-senate-XIBMNQBEIZDXJAXEKF263M7X24/"
+        },
+        {
+          "name": "The Boston Report",
+          "url": "https://thebostonreport.com/2026/12/12/morning-briefing-december-12-2026"
+        }
+      ]
+    },
+    {
+      "id": "ima-passing-out",
+      "cat": "india",
+      "title": "576 officers join the Army at the IMA Dehradun passing out parade",
+      "summary": "Some 576 Indian cadets were commissioned into the Army at the Indian Military Academy's passing out parade in Dehradun on Saturday, reviewed by Chief of Defence Staff General N.S. Raja Subramani. In all, 612 cadets passed out, including 36 from 14 friendly foreign countries. Siddharth Singh won the Sword of Honour.",
+      "exam": "The Indian Military Academy, Dehradun, was established in 1932.",
+      "stat": {
+        "n": "576",
+        "l": "new Army officers commissioned"
+      },
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/indian-army-welcomes-576-new-officers-after-passing-out-parade-at-ima-dehradun/"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "when": "Sun 2:00 PM",
+      "text": "India vs Sri Lanka, 1st of three ODIs, in Visakhapatnam."
+    },
+    {
+      "when": "Mon 14 Dec",
+      "text": "G20 Leaders' Summit opens at Trump National Doral, Miami."
+    },
+    {
+      "when": "Mon 12:00 PM",
+      "text": "India's November wholesale (WPI) inflation data; retail CPI figures are also expected."
+    },
+    {
+      "when": "Mon 14 Dec",
+      "text": "Bidding closes for Lalbaba Engineering's ₹967-crore IPO."
+    },
+    {
+      "when": "Tue 15 Dec",
+      "text": "Bidding closes for the ₹3,350-crore IPO of OYO parent PRISM."
+    }
+  ]
+}
