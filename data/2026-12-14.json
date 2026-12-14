@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-14",
+  "covers": "13 Dec 2026",
+  "updated": "2026-12-14T05:49:00+05:30",
+  "brief": [
+    {
+      "text": "Modi reached Miami for the G20 summit hosted by Trump; a US trade deal may not be ready this week.",
+      "story": "modi-g20-miami"
+    },
+    {
+      "text": "The BSF found a 150-metre cross-border tunnel in Samba, a day after foiling an infiltration bid.",
+      "story": "samba-tunnel"
+    },
+    {
+      "text": "Sri Lanka chased 341 to beat India by six wickets in Vizag despite hundreds from Kohli and Rohit.",
+      "story": "ind-sl-1st-odi"
+    },
+    {
+      "text": "Foreign investors have bought a net ₹16,743 crore of Indian shares so far in December.",
+      "story": "fpi-december"
+    },
+    {
+      "text": "Russia and Ukraine plan to swap 1,702 prisoners each on 15–16 December, alongside agreed holiday truces.",
+      "story": "ukraine-prisoner-swap"
+    }
+  ],
+  "markets": {
+    "asof": "Indian close, Fri 11 Dec",
+    "items": [
+      {
+        "k": "Sensex",
+        "v": "84,605.19",
+        "c": "+0.91%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty 50",
+        "v": "25,921.80",
+        "c": "+0.79%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty Midcap 100",
+        "v": "",
+        "c": "+0.13%",
+        "dir": "up"
+      },
+      {
+        "k": "Nifty Smallcap 100",
+        "v": "",
+        "c": "−0.40%",
+        "dir": "down"
+      },
+      {
+        "k": "Rupee vs $",
+        "v": "92.45",
+        "c": "+0.30%",
+        "dir": "up"
+      },
+      {
+        "k": "Brent crude ($/bbl)",
+        "v": "84.77",
+        "c": "−6.0%",
+        "dir": "down"
+      },
+      {
+        "k": "Dow (US close)",
+        "v": "48,994",
+        "c": "−0.31%",
+        "dir": "down"
+      },
+      {
+        "k": "S&P 500 (US close)",
+        "v": "7,066",
+        "c": "+0.28%",
+        "dir": "up"
+      },
+      {
+        "k": "Nasdaq (US close)",
+        "v": "23,588",
+        "c": "+1.09%",
+        "dir": "up"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "modi-g20-miami",
+      "cat": "india",
+      "title": "Modi lands in Miami for the G20 summit; India-US trade deal still in the works",
+      "summary": "Prime Minister Narendra Modi reached Miami on Sunday for the two-day G20 summit Donald Trump is hosting at his Doral resort, Modi's 13th. He will speak at sessions on growth, energy and innovation and hold bilateral talks. US Secretary of State Marco Rubio said India-US trade talks had made major progress, but a deal may not be ready this week.",
+      "why": "Xi Jinping attends and dines with Trump on Tuesday, while Vladimir Putin joins only remotely.",
+      "exam": "India held the G20 presidency in 2023; the African Union became a permanent G20 member at the New Delhi summit.",
+      "stat": {
+        "n": "13th",
+        "l": "G20 summit for Modi"
+      },
+      "sources": [
+        {
+          "name": "WION",
+          "url": "https://www.wionews.com/world/pm-modi-arrives-in-miami-for-g20-summit-to-meet-senior-heads-of-state-and-top-global-ceos-1797191075293"
+        },
+        {
+          "name": "Asianet Newsable (ANI)",
+          "url": "https://newsable.asianetnews.com/world/pm-narendra-modi-arrives-in-miami-for-the-21st-g20-leaders-summit-articleshow-ht4dw1s"
+        },
+        {
+          "name": "GMA News (Reuters)",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1012526/weakened-trump-goes-to-g20-in-florida-in-search-of-win/story/"
+        }
+      ]
+    },
+    {
+      "id": "samba-tunnel",
+      "cat": "india",
+      "title": "BSF finds 150-metre cross-border tunnel in Samba a day after a foiled infiltration",
+      "summary": "The Border Security Force found a 150-metre cross-border tunnel near the International Border in the Gaghwal sector of Jammu's Samba district on Sunday. The search began after troops engaged suspected intruders late on Saturday. Officials said the tunnel was in its final stages of construction, and digging tools including a spade and a compass were recovered. No casualties were reported.",
+      "why": "It is the first major tunnel reported in Samba since May 2022.",
+      "exam": "The Border Security Force, raised on 1 December 1965, guards India's borders with Pakistan and Bangladesh.",
+      "stat": {
+        "n": "150 m",
+        "l": "length of the tunnel"
+      },
+      "sources": [
+        {
+          "name": "The Federal (PTI)",
+          "url": "https://thefederal.com/category/states/north/jammu-and-kashmir/bsf-foils-infiltration-bid-unearths-150-metre-cross-border-tunnel-in-samba-266084"
+        },
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/jammu-and-kashmir/150-metre-cross-border-tunnel-detected-in-jammu-and-kashmir-s-samba-day-after-failed-infiltration-bid-2026-12-13-1061724"
+        }
+      ]
+    },
+    {
+      "id": "ind-sl-1st-odi",
+      "cat": "sports",
+      "title": "Sri Lanka chase 341 to beat India by six wickets despite Kohli and Rohit hundreds",
+      "summary": "Kusal Mendis (123) and Pavan Rathnayake (119) added 243 for the third wicket as Sri Lanka reached 345 for 4 in 42.1 overs in the first ODI in Visakhapatnam. India had made 340 on the back of Virat Kohli's 136 and Rohit Sharma's 116, but lost their last eight wickets for 64 runs.",
+      "why": "Sri Lanka lead the three-match series 1–0; the second ODI is in Bengaluru on Wednesday.",
+      "exam": "Kohli's 136 was his 56th ODI century, extending his own world record.",
+      "stat": {
+        "n": "243",
+        "l": "Mendis-Rathnayake stand"
+      },
+      "sources": [
+        {
+          "name": "Geo News (AFP)",
+          "url": "https://www.geo.tv/latest/694961-mendis-rathnayake-star-as-sri-lanka-thrash-india-in-first-odi"
+        },
+        {
+          "name": "The Thursday Times",
+          "url": "https://thursdaytimes.com/2026/12/13/sports/sri-lanka-chase-341-beat-india-first-odi-kohli-rohit-hundreds/"
+        }
+      ]
+    },
+    {
+      "id": "markets-week-ahead",
+      "cat": "markets",
+      "title": "Inflation data and global rate decisions in focus after the Sensex's weekly gain",
+      "summary": "Indian shares open the week after the Sensex closed on Friday at 84,605.19 and the Nifty 50 at 25,921.80, both up about 0.9% on the week. November inflation figures are due on Monday, the ECB and Bank of England decide rates on Thursday, and the Bank of Japan rules on Friday, when RBI policy minutes are also released.",
+      "why": "Polls expect retail inflation near 6.3% for November, above the RBI's 6% upper tolerance limit.",
+      "stat": {
+        "n": "84,605",
+        "l": "Sensex at Friday's close"
+      },
+      "sources": [
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/trading/week-ahead-india-inflation-rbi-minutes-us-tech-earnings-and-global-rate-decisions-in-focus/article-204952/"
+        },
+        {
+          "name": "IBTimes India",
+          "url": "https://www.ibtimes.co.in/inflation-data-crude-oil-prices-fii-flows-likely-drive-stock-market-this-week-909117"
+        },
+        {
+          "name": "Goodreturns",
+          "url": "https://www.goodreturns.in/news/indian-stock-market-outlook-next-week-14-18-december-2026-sensex-nifty-likely-to-trade-rangebound-fi-1553503.html"
+        }
+      ]
+    },
+    {
+      "id": "fpi-december",
+      "cat": "economy",
+      "title": "Foreign investors put ₹16,743 crore into Indian shares so far in December",
+      "summary": "Foreign portfolio investors have bought a net ₹16,743 crore of Indian equities this month, depository data show, extending November's record buying. About ₹11,757 crore came through the stock exchanges and the rest through the primary market. Their net selling for 2026 has narrowed to about ₹1.21 lakh crore, from nearly ₹3 lakh crore a few weeks ago.",
+      "why": "Foreign funds are still selling Indian debt, with net outflows of ₹5,688 crore this month.",
+      "exam": "SEBI, which regulates foreign portfolio investors, is headquartered in Mumbai and became a statutory body in 1992.",
+      "stat": {
+        "n": "₹16,743 cr",
+        "l": "net FPI equity buying in December"
+      },
+      "sources": [
+        {
+          "name": "Tripura Net (News On AIR)",
+          "url": "https://tripuranet.com/fpis-infuse-%E2%82%B916743-crore-into-indian-equities-in-december-so-far.html"
+        },
+        {
+          "name": "NewsAgent Data (Mint)",
+          "url": "https://newsagentdata.com/news/a/1367214411-foreign-portfolio-investors-invested-16-743-crore-in-indian"
+        },
+        {
+          "name": "The Hans India",
+          "url": "https://www.thehansindia.com/business/market-compass/fpis-carry-novembers-buying-frenzy-into-december-1149042"
+        }
+      ]
+    },
+    {
+      "id": "drone-hub-kanpur",
+      "cat": "india",
+      "title": "Rajnath Singh opens a national military drone technology hub at IIT Kanpur",
+      "summary": "Defence Minister Rajnath Singh and Uttar Pradesh Chief Minister Yogi Adityanath launched the National Military Drone Technology Hub at IIT Kanpur on Sunday. It will bring together the armed forces, DRDO, industry, start-ups and academia to build drones and counter-drone systems in India. Singh asked the three services to agree on common requirements and standards.",
+      "why": "Singh said counter-drone defences and electronic warfare need the same priority as drones themselves.",
+      "exam": "IIT Kanpur was set up in 1959; DRDO, India's defence research agency, is headquartered in New Delhi.",
+      "stat": {
+        "n": "Kanpur",
+        "l": "home of the new drone hub"
+      },
+      "sources": [
+        {
+          "name": "Morung Express (IANS)",
+          "url": "https://www.morungexpress.com/rajnath-singh-inaugurates-indias-first-military-drone-technology-hub-at-iit-kanpur"
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/national/rajnath-opens-military-drone-hub-at-iit-kanpur"
+        },
+        {
+          "name": "Bharatshakti",
+          "url": "https://bharatshakti.in/rajnath-singh-launches-rs-500-crore-military-drone-technology-hub-at-iit-kanpur/"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-prisoner-swap",
+      "cat": "world",
+      "title": "Russia and Ukraine to swap 1,702 prisoners each this week; holiday truces agreed",
+      "summary": "Russia and Ukraine are set to exchange 3,404 prisoners, 1,702 from each side, on 15 and 16 December, after Donald Trump said Vladimir Putin had also agreed to ceasefires from 31 December to 2 January and 6 to 8 January. On Sunday, Volodymyr Zelenskyy urged allies not to welcome Russia back while it keeps striking Ukraine's power grid.",
+      "why": "Zelenskyy says it will be the largest prisoner exchange of the war.",
+      "stat": {
+        "n": "3,404",
+        "l": "prisoners in the planned swap"
+      },
+      "sources": [
+        {
+          "name": "KSAT (AP)",
+          "url": "https://www.ksat.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"
+        }
+      ]
+    },
+    {
+      "id": "hormuz-mines",
+      "cat": "world",
+      "title": "Iran says five tankers hit mines in the Strait of Hormuz; US denies the claim",
+      "summary": "Iran's Revolutionary Guards said on Sunday that five tankers had struck naval mines in the Strait of Hormuz over the previous 24 hours, a claim US Central Command denied. Yemen's Houthis said they attacked Riyadh, Jeddah and a Saudi pipeline, while Saudi Arabia's defence minister is expected to urge Trump to ease tensions with Tehran.",
+      "why": "Any threat to Hormuz shipping can push up oil prices, a key risk for India's import bill.",
+      "exam": "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and the Arabian Sea.",
+      "stat": {
+        "n": "5",
+        "l": "tankers Iran says hit mines"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+        },
+        {
+          "name": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-13-2026"
+        }
+      ]
+    },
+    {
+      "id": "ipo-week",
+      "cat": "business",
+      "title": "Carlsberg India and Svatantra Microfin lead a busy week for IPOs",
+      "summary": "Carlsberg India's ₹3,700-crore public offer opens on Thursday, and microlender Svatantra Microfin's issue of over ₹2,100 crore opens on Wednesday, along with Silverton Industries. APPL Containers and Hotel Polo Towers are among other issues due this week, which together aim to raise more than ₹5,000 crore, according to ET Now.",
+      "why": "Fintech firm Navi has separately filed draft papers for an IPO of up to $323.7 million.",
+      "stat": {
+        "n": "₹3,700 cr",
+        "l": "Carlsberg India IPO size"
+      },
+      "sources": [
+        {
+          "name": "Inshorts (ET Now)",
+          "url": "https://inshorts.com/en/news/carlsberg-india-ipo--6-others-to-raise-over--5-000-cr-this-week-1797159556251"
+        },
+        {
+          "name": "News Minimalist (Business Standard)",
+          "url": "https://www.newsminimalist.com/articles/eight-ipos-including-carlsberg-and-svatantra-microfin-to-open-next-week-8f52b5e7"
+        },
+        {
+          "name": "PYMNTS",
+          "url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/indian-fintech-navi-aims-to-rise-323-million-with-ipo/"
+        }
+      ]
+    },
+    {
+      "id": "coal-auction",
+      "cat": "business",
+      "title": "Reliance and an Adani unit win coal blocks in the latest commercial auction",
+      "summary": "Reliance Industries won the Ustali and Chhatabar Combined blocks in Odisha's Ib Valley in the Coal Ministry's latest auction of 15 mines across seven states, held from 7 to 10 December. An Adani Enterprises subsidiary took Odisha's Meenakshi Central block with a 101.25% revenue-share bid, narrowly beating Singareni Collieries.",
+      "why": "The 15 blocks together hold more than 13.8 billion tonnes of estimated coal resources.",
+      "exam": "Coal India, the state-owned miner and the world's largest coal producer, is headquartered in Kolkata.",
+      "stat": {
+        "n": "15",
+        "l": "coal blocks auctioned"
+      },
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/industry/news/reliance-adani-group-expand-coal-footprint-amid-india-s-energy-push-126121300747_1.html"
+        }
+      ]
+    },
+    {
+      "id": "openai-revenue",
+      "cat": "tech",
+      "title": "OpenAI ran 42% behind its business revenue target in November, WSJ reports",
+      "summary": "OpenAI's sales of business products were running 42% short of its internal quarterly target in November, the Wall Street Journal reported, citing figures it had seen. The company missed goals in nearly all segments, and its annualised revenue has stalled at about $50 billion. OpenAI has not publicly confirmed the figures.",
+      "why": "Big customers cut spending on GPT-6.2 soon after its launch; OpenAI is preparing for a possible 2027 listing.",
+      "stat": {
+        "n": "−42%",
+        "l": "business revenue vs target"
+      },
+      "sources": [
+        {
+          "name": "Gizmodo",
+          "url": "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/company-news/openai-misses-revenue-targets-as-new-ai-model-disappoints--wsj-5082961"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/openai-reportedly-ran-42-behind-its-business-revenue-target-in-november/"
+        }
+      ]
+    },
+    {
+      "id": "north-india-fog",
+      "cat": "india",
+      "title": "IMD warns of dense fog over Delhi and north India until Thursday",
+      "summary": "The India Meteorological Department expects very dense fog over Delhi-NCR, Punjab, Haryana and Chandigarh on Monday, and dense fog from Tuesday to Thursday. Night temperatures across northwest India are set to fall by 3 to 4°C, and cold wave conditions are likely in parts of Rajasthan on 15 and 16 December.",
+      "exam": "The India Meteorological Department was set up in 1875 and is headquartered in New Delhi.",
+      "stat": {
+        "n": "3–4°C",
+        "l": "expected fall in night temperatures"
+      },
+      "sources": [
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/india/2026/12/13/cold-wave-awaits-northwest-india-dense-fog-in-northeast-what-imd-weather-bulletin.html"
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/india/imd-issues-orange-alert-for-north-india-fog-cold-wave/tldr"
+        }
+      ]
+    },
+    {
+      "id": "parliament-attack-25",
+      "cat": "india",
+      "title": "Leaders mark 25 years since the 2001 terror attack on Parliament",
+      "summary": "Vice-President C.P. Radhakrishnan, Lok Sabha Speaker Om Birla, Home Minister Amit Shah, Defence Minister Rajnath Singh and opposition leader Rahul Gandhi paid floral tributes at Parliament House on Sunday to those who died defending the complex on 13 December 2001. Prime Minister Modi paid homage in a post on X.",
+      "exam": "The 13 December 2001 attack on Parliament was carried out by Lashkar-e-Taiba and Jaish-e-Mohammed terrorists.",
+      "stat": {
+        "n": "25 yrs",
+        "l": "since the Parliament attack"
+      },
+      "sources": [
+        {
+          "name": "The Statesman",
+          "url": "https://www.thestatesman.com/india/parliament-attack-nation-pays-tribute-to-martyrs-on-25th-anniversary-amit-shah-rajnath-singh-reaffirm-resolve-against-terrorism-1503674067.html"
+        },
+        {
+          "name": "The News Mill (ANI)",
+          "url": "https://thenewsmill.com/2026/12/pm-modi-and-leaders-mark-25-years-since-2001-parliament-terror-attack/"
+        }
+      ]
+    },
+    {
+      "id": "lakshya-wtf-semis",
+      "cat": "sports",
+      "title": "Lakshya Sen's unbeaten run ends in World Tour Finals semis against Antonsen",
+      "summary": "Lakshya Sen lost 11–21, 12–21 to Denmark's Anders Antonsen in the semifinals of the BWF World Tour Finals in Hangzhou on Saturday. The Indian had topped his group unbeaten, beating world No. 1 Kunlavut Vitidsarn, Antonsen and world champion Alex Lanier. It was his second semifinal at the season-ending event, after 2021.",
+      "why": "India ended the 2026 World Tour season with nine titles and six silver medals.",
+      "stat": {
+        "n": "9",
+        "l": "India's World Tour titles in 2026"
+      },
+      "sources": [
+        {
+          "name": "IANS",
+          "url": "https://ianslive.in/world-tour-finals-lakshya-bows-out-to-antonsen-in-semis-india-sign-off-with-nine-titles-in-2026--20261212220056"
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/sports/antonsen-ends-lakshyas-world-tour-finals-run"
+        }
+      ]
+    },
+    {
+      "id": "geminids",
+      "cat": "science",
+      "title": "Geminid meteor shower at its peak; Monday night also good for viewing",
+      "summary": "The Geminid meteor shower, active from 4 to 17 December, peaked overnight into Monday, and Monday night should also offer a good show. Under clear, dark skies, watchers in India can see 40 to 50 meteors an hour, with the best views after midnight. A crescent Moon sets early, and no telescope is needed.",
+      "exam": "The Geminids are linked to the asteroid 3200 Phaethon, while most meteor showers come from comets.",
+      "stat": {
+        "n": "40–50",
+        "l": "meteors an hour in dark skies"
+      },
+      "sources": [
+        {
+          "name": "Zee News",
+          "url": "https://english.zeenews.com/lifestyle/article-geminid-meteor-shower-2026-peak-timings-where-to-watch-and-viewing-tips-for-india-3164643"
+        },
+        {
+          "name": "Sunday Guardian",
+          "url": "https://sundayguardianlive.com/trending/geminid-meteor-shower-2026-when-will-it-peak-in-india-and-can-you-watch-it-from-your-city-check-date-and-time-visibility-best-viewing-tips-and-more-335020/"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "when": "Mon 14 Dec",
+      "text": "India's November retail (CPI) and wholesale (WPI) inflation data."
+    },
+    {
+      "when": "14–15 Dec",
+      "text": "G20 leaders' summit at Trump National Doral, Miami; Trump and Xi dine on Tuesday."
+    },
+    {
+      "when": "15–16 Dec",
+      "text": "Russia-Ukraine exchange of 1,702 prisoners from each side."
+    },
+    {
+      "when": "Wed 2:00 PM",
+      "text": "India vs Sri Lanka, 2nd ODI, in Bengaluru."
+    },
+    {
+      "when": "17–18 Dec",
+      "text": "ECB and Bank of England decisions on Thursday; Bank of Japan and RBI policy minutes on Friday."
+    }
+  ]
+}
