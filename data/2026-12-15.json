@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-15",
+  "covers": "14 Dec 2026",
+  "updated": "2026-12-15T05:53:30+05:30",
+  "brief": [
+    {
+      "text": "India and the US signed an interim trade pact in Miami with Modi and Trump present; tariff terms are awaited.",
+      "story": "india-us-deal"
+    },
+    {
+      "text": "Retail inflation rose to 6.17% in November, above the RBI's 6% upper limit for a second month.",
+      "story": "cpi-november"
+    },
+    {
+      "text": "The Sensex closed flat at 84,602.55 and the Nifty edged up to 25,931.50; the rupee hit a two-week high.",
+      "story": "sensex-flat"
+    },
+    {
+      "text": "A Microsoft Azure outage forced IndiGo to cancel 287 flights on Monday, affecting about 51,000 passengers.",
+      "story": "indigo-outage"
+    },
+    {
+      "text": "ixigo agreed to buy control of Yatra India for up to ₹1,081 crore, with an open offer at ₹110.",
+      "story": "ixigo-yatra"
+    }
+  ],
+  "markets": {
+    "asof": "Indian close, Mon 14 Dec",
+    "items": [
+      {
+        "k": "Sensex",
+        "v": "84,602.55",
+        "c": "0.00%",
+        "dir": "flat"
+      },
+      {
+        "k": "Nifty 50",
+        "v": "25,931.50",
+        "c": "+0.04%",
+        "dir": "up"
+      },
+      {
+        "k": "Rupee vs $",
+        "v": "92.18",
+        "c": "+0.26%",
+        "dir": "up"
+      },
+      {
+        "k": "Dow (US close)",
+        "v": "48,500",
+        "c": "−1.01%",
+        "dir": "down"
+      },
+      {
+        "k": "S&P 500 (US close)",
+        "v": "6,985",
+        "c": "−1.15%",
+        "dir": "down"
+      },
+      {
+        "k": "Nasdaq (US close)",
+        "v": "23,309",
+        "c": "−1.18%",
+        "dir": "down"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "india-us-deal",
+      "cat": "india",
+      "title": "India and US sign interim trade pact at G20 in Miami; tariff terms not yet public",
+      "summary": "Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed an interim bilateral trade agreement at Trump National Doral on Monday, US time, with Narendra Modi and Donald Trump present. The External Affairs Ministry said talks had concluded and named exporters, farmers, fishermen, start-ups and MSMEs as major gainers. Tariff details have not been released.",
+      "why": "Exporters now await the US tariff rate on Indian goods, the key detail not yet published.",
+      "stat": {
+        "n": "Interim",
+        "l": "India-US trade pact signed in Miami"
+      },
+      "sources": [
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/usa-news/mea-hails-india-us-trade-deal-signing-miami-highlights-gains-for-exporters-farmers-and-msmes"
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/international/india-us-seal-trade-deal-at-g20-in-miami"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/donald-trump-says-us-india-will-sign-trade-deal-at-g20-summit-126121500045_1.html"
+        }
+      ]
+    },
+    {
+      "id": "cpi-november",
+      "cat": "economy",
+      "title": "Retail inflation rises to 6.17% in November as food inflation climbs to 9.04%",
+      "summary": "Consumer price inflation rose to 6.17% in November from 6.09% in October, official data showed on Monday, staying above the RBI's 6% upper tolerance limit for a second month. Food inflation reached 9.04%. Rural inflation was 6.74% and urban 5.46%. Onion, garlic and sugar drove the rise, while tomato and potato prices fell.",
+      "why": "The RBI raised the repo rate by 50 basis points to 6% earlier this month.",
+      "exam": "CPI is released by MoSPI's National Statistics Office; the RBI's inflation target is 4% within a 2–6% band.",
+      "stat": {
+        "n": "6.17%",
+        "l": "CPI inflation, November"
+      },
+      "sources": [
+        {
+          "name": "MoSPI",
+          "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html"
+        }
+      ]
+    },
+    {
+      "id": "sensex-flat",
+      "cat": "markets",
+      "title": "Sensex ends flat and Nifty edges up as pharma gains offset FMCG losses",
+      "summary": "The Sensex closed at 84,602.55 on Monday, down 2.64 points, while the Nifty 50 rose 9.70 points to 25,931.50 after a range-bound session. Sun Pharma led Nifty gainers, up 3.32%, while Trent and ITC were the biggest drags. The rupee firmed to 92.18 per dollar, a two-week high, helped by foreign inflows into stocks.",
+      "why": "Wall Street fell more than 1% overnight on interest-rate worries.",
+      "stat": {
+        "n": "25,931.50",
+        "l": "Nifty 50 close, +0.04%"
+      },
+      "sources": [
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/trading/market-wrap-dec-14-sensex-falls-174-points-nifty-50-settles-at-25-886-ps-bs-it-fmcg-drag/article-205005/"
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/business/sensex-nifty-end-flat-as-pharma-offsets-fmcg"
+        },
+        {
+          "name": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40453551/indian-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar"
+        }
+      ]
+    },
+    {
+      "id": "indigo-outage",
+      "cat": "tech",
+      "title": "Microsoft Azure outage forces IndiGo to cancel about 12% of Monday's flights",
+      "summary": "A global outage in Microsoft's Azure storage service knocked out IndiGo's reservation and check-in systems, and the airline cancelled 287 of its 2,253 scheduled flights on Monday, the Civil Aviation Ministry said. About 51,000 passengers were affected. Systems were restored around 6 am, and IndiGo offered free rescheduling or full refunds.",
+      "why": "IndiGo shares fell 1.21%; Meta's apps also suffered a separate outage the same day.",
+      "stat": {
+        "n": "287",
+        "l": "IndiGo flights cancelled"
+      },
+      "sources": [
+        {
+          "name": "American Bazaar",
+          "url": "https://americanbazaaronline.com/2026/12/14/microsoft-outage-disrupts-indigo-flights-494508/"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/microsoft-azure-outage-indigo-flights-meta-apps-121426"
+        },
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/trading/market-wrap-dec-14-sensex-falls-174-points-nifty-50-settles-at-25-886-ps-bs-it-fmcg-drag/article-205005/"
+        }
+      ]
+    },
+    {
+      "id": "wpi-november",
+      "cat": "economy",
+      "title": "Wholesale inflation eases to 11.92% in November as fuel costs cool",
+      "summary": "Inflation measured by the wholesale price index slowed to 11.92% in November from 12.29% in October. Fuel and power inflation eased to 31.22% from 32.84%, manufactured products to 9.05% from 9.54%, and food articles to 7.81% from 8.26%. Non-food articles rose faster, at 13.85%.",
+      "exam": "WPI is compiled by the Office of the Economic Adviser in the Commerce and Industry Ministry's DPIIT.",
+      "stat": {
+        "n": "11.92%",
+        "l": "WPI inflation, November"
+      },
+      "sources": [
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/business/wpi-inflation-declines-to-11-92-in-november-as-food-fuel-price-pressures-ease/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "ixigo-yatra",
+      "cat": "business",
+      "title": "ixigo to buy control of Yatra India for up to ₹1,081 crore",
+      "summary": "Travel platform ixigo will buy up to 62.66% of Yatra Online Ltd, first acquiring 55.59% from units of Nasdaq-listed Yatra Online Inc for about ₹960 crore, then making a mandatory open offer for 26% at ₹110 a share. The Nasdaq-listed parent plans to pass the proceeds to its shareholders and delist. The first tranche should close by 15 April 2027.",
+      "why": "The deal puts two Indian online travel brands under one owner.",
+      "stat": {
+        "n": "₹1,081 cr",
+        "l": "Top value for up to 62.66%"
+      },
+      "sources": [
+        {
+          "name": "PR Newswire Asia",
+          "url": "https://en.prnasia.com/releases/global/yatra-to-sell-controlling-stake-to-ixigo-560517.shtml"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/ixigo-to-acquire-controlling-stake-in-yatra-online-for-up-to-rs-1081-cr-12909473"
+        }
+      ]
+    },
+    {
+      "id": "modi-bilaterals",
+      "cat": "india",
+      "title": "Modi meets UK PM Burnham and Germany's Merz in Miami, plus Tim Cook and Pichai",
+      "summary": "On the G20 sidelines, Narendra Modi held his first meeting with UK Prime Minister Andy Burnham, covering the India-UK trade agreement, defence, AI and clean energy, and met German Chancellor Friedrich Merz for the third time this year. He also discussed manufacturing in India with Apple's Tim Cook and AI investment with Google's Sundar Pichai.",
+      "why": "India and the UK aim to double bilateral trade ahead of 2030.",
+      "stat": {
+        "n": "1st",
+        "l": "Modi-Burnham meeting"
+      },
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/external-affairs-defence-security/news/pm-modi-meets-burnham-merz-cook-and-pichai-on-sidelines-of-g20-summit-126121401084_1.html"
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/india/g20-summit-pm-narendra-modi-meets-global-counterparts-tech-ceos-in-miami-4253193"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/world/2026/12/14/pm-modi-g20-summit-miami-tim-cook-pichai.html"
+        }
+      ]
+    },
+    {
+      "id": "g20-vietnam",
+      "cat": "world",
+      "title": "US signs trade deal with Vietnam at G20; Trump and Xi to dine on Tuesday",
+      "summary": "Trump and Vietnam's President To Lam signed a trade deal at the G20 summit in Doral, under which Vietnam will scrap tariffs on almost all US exports and buy over $2.6 billion of US farm goods, while a Vietnamese airline orders more than 20 Boeing 777s. Trump dines with Xi Jinping on Tuesday; their trade truce expires on 10 January.",
+      "exam": "The US hosts the G20 in 2026, and the UK takes over the presidency in 2027.",
+      "stat": {
+        "n": "20+",
+        "l": "Boeing 777s in Vietnam deal"
+      },
+      "sources": [
+        {
+          "name": "Just the News (AP)",
+          "url": "https://justthenews.com/nation/economy/us-vietnam-sign-trade-deal-g20-summit-including-boeing-planes-and-end-tariffs-us"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/g20-summit-kicks-off-in-miami-with-a-vietnam-trade-deal-expected-and-another-trump-xi-meeting-100000131.html"
+        }
+      ]
+    },
+    {
+      "id": "wall-street",
+      "cat": "markets",
+      "title": "Wall Street falls over 1% as rate worries hit banks and chipmakers",
+      "summary": "The S&P 500 fell 1.15% to 6,984.58 on Monday, the Dow lost 494 points to 48,499.55 and the Nasdaq dropped 1.18% to 23,308.75. An early gain faded as investors worried that higher interest rates would slow the economy. Banks weighed, the Philadelphia chip index fell 3.07%, and Boeing and Intel slid more than 5%.",
+      "stat": {
+        "n": "−1.15%",
+        "l": "S&P 500, Monday"
+      },
+      "sources": [
+        {
+          "name": "Yahoo Finance (AP)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+        },
+        {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "hormuz-mines",
+      "cat": "world",
+      "title": "Iran says five tankers hit mines in Hormuz on Monday; US says strait is open",
+      "summary": "Iran's navy said five tankers struck mines and caught fire in the Strait of Hormuz on Monday, without naming the ships, after a similar claim on Sunday. Britain's UKMTO reported a tanker ablaze off Oman after an unidentified projectile hit it, while US Central Command says the strait is open. Brent rose more than 1% to about $85.9.",
+      "why": "Costlier crude raises India's import bill; Brent had dropped 6% on Friday.",
+      "exam": "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and the Arabian Sea.",
+      "stat": {
+        "n": "5",
+        "l": "Tankers Iran says hit mines Monday"
+      },
+      "sources": [
+        {
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en/202612140760"
+        },
+        {
+          "name": "Al-Monitor (Reuters)",
+          "url": "https://www.al-monitor.com/originals/2026/12/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "black-box",
+      "cat": "business",
+      "title": "Black Box wins its biggest order, a $500 million US data-centre contract",
+      "summary": "IT infrastructure firm Black Box has won an order worth over $500 million from an unnamed global hyperscaler for fibre connectivity and network services at a US data centre, its largest ever. About $200 million comes from interim orders already in its backlog. The work runs 24 to 36 months, and its shares rose more than 3% in morning trade.",
+      "stat": {
+        "n": "$500 mn+",
+        "l": "Order from a US hyperscaler"
+      },
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/black-box-bags-500-million-data-centre-order-from-global-hyperscaler-in-us"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/stocks/black-box-shares-gain-over-3-after-securing-500-million-order-for-us-hyperscale-data-centre-project"
+        }
+      ]
+    },
+    {
+      "id": "ipos-close",
+      "cat": "business",
+      "title": "Atomberg and OYO IPOs close today; Atomberg issue over six times subscribed",
+      "summary": "Fan maker Atomberg's ₹1,329-crore IPO, priced at ₹120 to ₹127 a share, was subscribed more than six times by the second day, with retail investors bidding nearly 13 times their quota. OYO's ₹3,350-crore issue, run by Oravel Stays, also closes on Tuesday; its shares are due to list on 18 December.",
+      "stat": {
+        "n": "6x+",
+        "l": "Atomberg IPO, by day two"
+      },
+      "sources": [
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/business/markets/atomberg-ipo-gmp-today-subscription-status-price-band-listing-date-and-details-investors-must-know-2026-12-14-1061794"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/11/oyo-ipo-opens-for-subscription-check-latest-gmp-price-band-lot-size-and-listing-date-details-here.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+        }
+      ]
+    },
+    {
+      "id": "energy-day",
+      "cat": "india",
+      "title": "India's energy efficiency improved by over 4% in 2025, says Vice-President",
+      "summary": "Vice-President C.P. Radhakrishnan said India's rate of energy efficiency improvement topped 4% in 2025, above its average since 2019, as he presented the National Energy Conservation Awards in New Delhi on Monday. He noted that power generation grew from about 1,000 billion units in 2013-14 to over 1,800 billion units in 2025-26.",
+      "exam": "National Energy Conservation Day is observed on 14 December; the Bureau of Energy Efficiency was set up under the Energy Conservation Act, 2001.",
+      "stat": {
+        "n": "4%+",
+        "l": "Energy efficiency gain, 2025"
+      },
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/indias-energy-efficiency-improvement-rate-exceeds-4-in-2025-vp-radhakrishnan/"
+        }
+      ]
+    },
+    {
+      "id": "palestine",
+      "cat": "india",
+      "title": "India backs a sovereign Palestinian state at an Arab Parliament event in Cairo",
+      "summary": "Minister of State for External Affairs Pabitra Margherita reaffirmed India's support for a negotiated two-state solution, with a sovereign, independent and viable Palestine living beside Israel. He spoke in Cairo at the launch of an Arab Parliament initiative backing Palestine, and cited India's humanitarian aid and its support for the UN agency UNRWA.",
+      "exam": "UNRWA is the UN agency for Palestine refugees; India recognised the State of Palestine in 1988.",
+      "stat": {
+        "n": "Cairo",
+        "l": "Where India restated its stand"
+      },
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/india-supports-establishment-of-independent-and-viable-state-of-palestine/"
+        }
+      ]
+    },
+    {
+      "id": "squash-worlds",
+      "cat": "sports",
+      "title": "India's men and women open World Squash Team Championships with 3–0 wins",
+      "summary": "India's men beat Kuwait 3–0 and the women swept China 3–0 on the opening day of the World Squash Team Championships in Cheongju, South Korea. Veer Chotrani, Ramit Tandon and Velavan Senthilkumar won for the men, while Anahat Singh, Rathika Seelan and Joshna Chinappa won for the women. The men face Spain next and the women Belgium.",
+      "stat": {
+        "n": "3–0",
+        "l": "Both Indian teams, day one"
+      },
+      "sources": [
+        {
+          "name": "Sportstar (via KioskNews)",
+          "url": "https://kiosknews.app/article/aa85239804ccd027"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "when": "Tue 15 Dec",
+      "text": "Atomberg and OYO IPOs close for subscription; OYO is due to list on 18 Dec."
+    },
+    {
+      "when": "Tue 15 Dec",
+      "text": "Rajnath Singh marks five years of the seven defence PSUs carved out of the Ordnance Factory Board."
+    },
+    {
+      "when": "Wed early IST",
+      "text": "Trump hosts Xi Jinping for dinner in Miami; their trade truce expires on 10 January."
+    },
+    {
+      "when": "Wed 11:00 AM",
+      "text": "IPL 2027 player auction in Goa: 66 slots and ₹297.95 crore in combined purses."
+    }
+  ]
+}
